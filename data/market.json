@@ -1,81 +1,81 @@
 {
-  "asOf": "2026-12-24T16:25:58.418Z",
+  "asOf": "2026-12-25T16:31:03.180Z",
   "stocks": [
     {
       "Code": "00400A",
-      "ClosingPrice": 10.01
+      "ClosingPrice": 10.31
     },
     {
       "Code": "00401A",
-      "ClosingPrice": 10.64
+      "ClosingPrice": 10.85
     },
     {
       "Code": "00402A",
-      "ClosingPrice": 8.88
-    },
-    {
-      "Code": "00403A",
-      "ClosingPrice": 7.11
-    },
-    {
-      "Code": "00404A",
-      "ClosingPrice": 7.21
-    },
-    {
-      "Code": "00405A",
-      "ClosingPrice": 5.79
-    },
-    {
-      "Code": "00406A",
-      "ClosingPrice": 5.86
-    },
-    {
-      "Code": "00407A",
-      "ClosingPrice": 6.41
-    },
-    {
-      "Code": "00408A",
-      "ClosingPrice": 6.7
-    },
-    {
-      "Code": "00409A",
-      "ClosingPrice": 7.12
-    },
-    {
-      "Code": "00410A",
       "ClosingPrice": 8.99
     },
     {
-      "Code": "00412A",
+      "Code": "00403A",
+      "ClosingPrice": 7.36
+    },
+    {
+      "Code": "00404A",
+      "ClosingPrice": 7.34
+    },
+    {
+      "Code": "00405A",
+      "ClosingPrice": 5.95
+    },
+    {
+      "Code": "00406A",
+      "ClosingPrice": 6.02
+    },
+    {
+      "Code": "00407A",
       "ClosingPrice": 6.62
     },
     {
+      "Code": "00408A",
+      "ClosingPrice": 6.82
+    },
+    {
+      "Code": "00409A",
+      "ClosingPrice": 7.29
+    },
+    {
+      "Code": "00410A",
+      "ClosingPrice": 9.2
+    },
+    {
+      "Code": "00412A",
+      "ClosingPrice": 6.77
+    },
+    {
       "Code": "00413A",
-      "ClosingPrice": 8.1
+      "ClosingPrice": 8.35
     },
     {
       "Code": "00415A",
-      "ClosingPrice": 6.16
+      "ClosingPrice": 6.29
     },
     {
       "Code": "00416A",
-      "ClosingPrice": 6.91
+      "ClosingPrice": 7.09
     },
     {
       "Code": "00418A",
-      "ClosingPrice": 7.17
+      "ClosingPrice": 7.45
     },
     {
       "Code": "00419A",
-      "ClosingPrice": 8.9
+      "ClosingPrice": 9.14
     },
     {
       "Code": "00420A",
-      "ClosingPrice": 9.37
+      "ClosingPrice": 9.58
     },
     {
       "Code": "00421A",
-      "ClosingPrice": 9.93
+      "ClosingPrice": 9.97
     },
     {
       "Code": "00422A",
@@ -83,91 +83,91 @@
     },
     {
       "Code": "00423A",
-      "ClosingPrice": 10
+      "ClosingPrice": 10.08
     },
     {
       "Code": "00425A",
-      "ClosingPrice": 10.34
+      "ClosingPrice": 10.49
     },
     {
       "Code": "0050",
-      "ClosingPrice": 87.05
+      "ClosingPrice": 89.25
     },
     {
       "Code": "0051",
-      "ClosingPrice": 113.15
+      "ClosingPrice": 113.65
     },
     {
       "Code": "0052",
-      "ClosingPrice": 50.9
+      "ClosingPrice": 52.2
     },
     {
       "Code": "0053",
-      "ClosingPrice": 23.81
+      "ClosingPrice": 24.42
     },
     {
       "Code": "0055",
-      "ClosingPrice": 37.63
+      "ClosingPrice": 37.96
     },
     {
       "Code": "0056",
-      "ClosingPrice": 44.32
+      "ClosingPrice": 44.76
     },
     {
       "Code": "0057",
-      "ClosingPrice": 260.1
+      "ClosingPrice": 266
     },
     {
       "Code": "0061",
-      "ClosingPrice": 21.83
+      "ClosingPrice": 21.82
     },
     {
       "Code": "006203",
-      "ClosingPrice": 159.1
+      "ClosingPrice": 161.3
     },
     {
       "Code": "006204",
-      "ClosingPrice": 189.4
+      "ClosingPrice": 191.05
     },
     {
       "Code": "006205",
-      "ClosingPrice": 38.76
+      "ClosingPrice": 38.7
     },
     {
       "Code": "006206",
-      "ClosingPrice": 37.31
+      "ClosingPrice": 37.2
     },
     {
       "Code": "006207",
-      "ClosingPrice": 29.01
+      "ClosingPrice": 28.88
     },
     {
       "Code": "006208",
-      "ClosingPrice": 196.15
+      "ClosingPrice": 200.95
     },
     {
       "Code": "00631L",
-      "ClosingPrice": 22.3
+      "ClosingPrice": 23.46
     },
     {
       "Code": "00632R",
-      "ClosingPrice": 11.7
+      "ClosingPrice": 11.39
     },
     {
       "Code": "00633L",
-      "ClosingPrice": 38.82
+      "ClosingPrice": 38.42
     },
     {
       "Code": "00634R",
-      "ClosingPrice": 3.45
+      "ClosingPrice": 3.47
     },
     {
       "Code": "00635U",
-      "ClosingPrice": 36.64
+      "ClosingPrice": 37.25
     },
     {
       "Code": "00636",
-      "ClosingPrice": 24.93
+      "ClosingPrice": 24.85
     },
     {
       "Code": "00636K",
@@ -175,63 +175,63 @@
     },
     {
       "Code": "00637L",
-      "ClosingPrice": 16.22
+      "ClosingPrice": 16.03
     },
     {
       "Code": "00638R",
-      "ClosingPrice": 7.5
+      "ClosingPrice": 7.56
     },
     {
       "Code": "00639",
-      "ClosingPrice": 12.6
+      "ClosingPrice": 12.58
     },
     {
       "Code": "00640L",
-      "ClosingPrice": 96.5
+      "ClosingPrice": 97.55
     },
     {
       "Code": "00641R",
-      "ClosingPrice": 3.82
+      "ClosingPrice": 3.78
     },
     {
       "Code": "00642U",
-      "ClosingPrice": 30.27
+      "ClosingPrice": 29.2
     },
     {
       "Code": "00643",
-      "ClosingPrice": 14.88
+      "ClosingPrice": 14.87
     },
     {
       "Code": "00645",
-      "ClosingPrice": 55.5
+      "ClosingPrice": 55.7
     },
     {
       "Code": "00646",
-      "ClosingPrice": 76.25
+      "ClosingPrice": 77.1
     },
     {
       "Code": "00647L",
-      "ClosingPrice": 126
+      "ClosingPrice": 128.85
     },
     {
       "Code": "00648R",
-      "ClosingPrice": 4.14
+      "ClosingPrice": 4.09
     },
     {
       "Code": "00650L",
-      "ClosingPrice": 13.85
+      "ClosingPrice": 13.9
     },
     {
       "Code": "00651R",
-      "ClosingPrice": 5.72
+      "ClosingPrice": 5.71
     },
     {
       "Code": "00652",
-      "ClosingPrice": 36.92
+      "ClosingPrice": 36.81
     },
     {
       "Code": "00653L",
-      "ClosingPrice": 50.25
+      "ClosingPrice": 50.1
     },
     {
       "Code": "00654R",
@@ -239,167 +239,151 @@
     },
     {
       "Code": "00655L",
-      "ClosingPrice": 26.92
+      "ClosingPrice": 26.58
     },
     {
       "Code": "00656R",
-      "ClosingPrice": 6.61
+      "ClosingPrice": 6.66
     },
     {
       "Code": "00657",
-      "ClosingPrice": 71.75
+      "ClosingPrice": 71.95
     },
     {
       "Code": "00657K",
-      "ClosingPrice": 21.65
+      "ClosingPrice": 21.74
     },
     {
       "Code": "00660",
-      "ClosingPrice": 45.39
+      "ClosingPrice": 45.84
     },
     {
       "Code": "00661",
-      "ClosingPrice": 78.4
+      "ClosingPrice": 78.65
     },
     {
       "Code": "00662",
-      "ClosingPrice": 23.29
+      "ClosingPrice": 23.68
     },
     {
       "Code": "00663L",
-      "ClosingPrice": 62.25
+      "ClosingPrice": 65.3
     },
     {
       "Code": "00664R",
-      "ClosingPrice": 1.88
+      "ClosingPrice": 1.83
     },
     {
       "Code": "00665L",
-      "ClosingPrice": 7.98
-    },
-    {
-      "Code": "00666R",
-      "ClosingPrice": 9.82
+      "ClosingPrice": 8.01
     },
     {
       "Code": "00668",
-      "ClosingPrice": 60.25
+      "ClosingPrice": 60.75
     },
     {
       "Code": "00668K",
-      "ClosingPrice": 18.21
+      "ClosingPrice": 18.32
     },
     {
       "Code": "00669R",
-      "ClosingPrice": 5.66
+      "ClosingPrice": 5.59
     },
     {
       "Code": "00670L",
-      "ClosingPrice": 163.6
+      "ClosingPrice": 169.9
     },
     {
       "Code": "00671R",
-      "ClosingPrice": 2.58
+      "ClosingPrice": 2.54
     },
     {
       "Code": "00673R",
-      "ClosingPrice": 10.99
+      "ClosingPrice": 11.35
     },
     {
       "Code": "00674R",
-      "ClosingPrice": 34.15
+      "ClosingPrice": 33.55
     },
     {
       "Code": "00675L",
-      "ClosingPrice": 186.95
+      "ClosingPrice": 196
     },
     {
       "Code": "00676R",
-      "ClosingPrice": 6.41
+      "ClosingPrice": 6.29
     },
     {
       "Code": "00678",
-      "ClosingPrice": 47.66
+      "ClosingPrice": 47.75
     },
     {
       "Code": "00680L",
-      "ClosingPrice": 6.15
+      "ClosingPrice": 6.18
     },
     {
       "Code": "00681R",
-      "ClosingPrice": 22.47
-    },
-    {
-      "Code": "00682U",
-      "ClosingPrice": 21.99
-    },
-    {
-      "Code": "00683L",
-      "ClosingPrice": 24.69
+      "ClosingPrice": 22.4
     },
     {
       "Code": "00684R",
-      "ClosingPrice": 14.17
+      "ClosingPrice": 14.15
     },
     {
       "Code": "00685L",
-      "ClosingPrice": 7.19
+      "ClosingPrice": 7.53
     },
     {
       "Code": "00686R",
-      "ClosingPrice": 1.17
+      "ClosingPrice": 1.14
     },
     {
       "Code": "00688L",
-      "ClosingPrice": 6.14
+      "ClosingPrice": 6.16
     },
     {
       "Code": "00689R",
-      "ClosingPrice": 23.62
+      "ClosingPrice": 23.59
     },
     {
       "Code": "00690",
-      "ClosingPrice": 58.25
+      "ClosingPrice": 59.7
     },
     {
       "Code": "00692",
-      "ClosingPrice": 74.15
+      "ClosingPrice": 75.8
     },
     {
       "Code": "00693U",
-      "ClosingPrice": 23.07
+      "ClosingPrice": 23.4
     },
     {
       "Code": "00700",
-      "ClosingPrice": 16.73
+      "ClosingPrice": 16.79
     },
     {
       "Code": "00701",
-      "ClosingPrice": 37.22
+      "ClosingPrice": 37.29
     },
     {
       "Code": "00702",
-      "ClosingPrice": 24.95
+      "ClosingPrice": 25.19
     },
     {
       "Code": "00703",
-      "ClosingPrice": 17.96
+      "ClosingPrice": 18.01
     },
     {
       "Code": "00706L",
-      "ClosingPrice": 18.08
-    },
-    {
-      "Code": "00707R",
-      "ClosingPrice": 33.11
+      "ClosingPrice": 18.06
     },
     {
       "Code": "00708L",
-      "ClosingPrice": 51.6
+      "ClosingPrice": 53.45
     },
     {
       "Code": "00709",
-      "ClosingPrice": 39.65
+      "ClosingPrice": 39.9
     },
     {
       "Code": "00710B",
@@ -407,7 +391,7 @@
     },
     {
       "Code": "00711B",
-      "ClosingPrice": 15.17
+      "ClosingPrice": 15.21
     },
     {
       "Code": "00712",
@@ -415,111 +399,111 @@
     },
     {
       "Code": "00713",
-      "ClosingPrice": 57.5
+      "ClosingPrice": 57.8
     },
     {
       "Code": "00714",
-      "ClosingPrice": 22.67
+      "ClosingPrice": 22.92
     },
     {
       "Code": "00715L",
-      "ClosingPrice": 63.5
+      "ClosingPrice": 59.55
     },
     {
       "Code": "00717",
-      "ClosingPrice": 13.77
+      "ClosingPrice": 13.81
     },
     {
       "Code": "00728",
-      "ClosingPrice": 47.7
+      "ClosingPrice": 48.65
     },
     {
       "Code": "00730",
-      "ClosingPrice": 26.5
+      "ClosingPrice": 26.4
     },
     {
       "Code": "00731",
-      "ClosingPrice": 83.45
+      "ClosingPrice": 84
     },
     {
       "Code": "00733",
-      "ClosingPrice": 49.46
+      "ClosingPrice": 50.6
     },
     {
       "Code": "00735",
-      "ClosingPrice": 78.9
+      "ClosingPrice": 80.7
     },
     {
       "Code": "00736",
-      "ClosingPrice": 29.08
+      "ClosingPrice": 29.07
     },
     {
       "Code": "00737",
-      "ClosingPrice": 38.6
+      "ClosingPrice": 39.11
     },
     {
       "Code": "00738U",
-      "ClosingPrice": 32.12
+      "ClosingPrice": 33.3
     },
     {
       "Code": "00739",
-      "ClosingPrice": 24.49
+      "ClosingPrice": 24.5
     },
     {
       "Code": "00752",
-      "ClosingPrice": 21.16
+      "ClosingPrice": 21.23
     },
     {
       "Code": "00753L",
-      "ClosingPrice": 7.21
+      "ClosingPrice": 7.19
     },
     {
       "Code": "00757",
-      "ClosingPrice": 136.7
+      "ClosingPrice": 138.85
     },
     {
       "Code": "00762",
-      "ClosingPrice": 97.6
+      "ClosingPrice": 99.2
     },
     {
       "Code": "00763U",
-      "ClosingPrice": 28.08
+      "ClosingPrice": 28.53
     },
     {
       "Code": "00770",
-      "ClosingPrice": 58.9
+      "ClosingPrice": 59.85
     },
     {
       "Code": "00771",
-      "ClosingPrice": 14.45
+      "ClosingPrice": 14.46
     },
     {
       "Code": "00775B",
-      "ClosingPrice": 31.35
+      "ClosingPrice": 31.36
     },
     {
       "Code": "00783",
-      "ClosingPrice": 24.22
+      "ClosingPrice": 24.15
     },
     {
       "Code": "00830",
-      "ClosingPrice": 69.75
+      "ClosingPrice": 71.75
     },
     {
       "Code": "00850",
-      "ClosingPrice": 72.4
+      "ClosingPrice": 73.65
     },
     {
       "Code": "00851",
-      "ClosingPrice": 63.75
+      "ClosingPrice": 64.85
     },
     {
       "Code": "00852L",
-      "ClosingPrice": 30.63
+      "ClosingPrice": 31.18
     },
     {
       "Code": "00861",
-      "ClosingPrice": 75.6
+      "ClosingPrice": 76.95
     },
     {
       "Code": "00865B",
@@ -527,19 +511,19 @@
     },
     {
       "Code": "00875",
-      "ClosingPrice": 74.9
+      "ClosingPrice": 75.7
     },
     {
       "Code": "00876",
-      "ClosingPrice": 69.85
+      "ClosingPrice": 71
     },
     {
       "Code": "00878",
-      "ClosingPrice": 27.45
+      "ClosingPrice": 27.71
     },
     {
       "Code": "00881",
-      "ClosingPrice": 36.29
+      "ClosingPrice": 37.19
     },
     {
       "Code": "00882",
@@ -547,191 +531,191 @@
     },
     {
       "Code": "00885",
-      "ClosingPrice": 16.57
-    },
-    {
-      "Code": "00891",
-      "ClosingPrice": 26.47
-    },
-    {
-      "Code": "00892",
-      "ClosingPrice": 27.9
-    },
-    {
-      "Code": "00893",
-      "ClosingPrice": 38.63
-    },
-    {
-      "Code": "00894",
-      "ClosingPrice": 33.2
-    },
-    {
-      "Code": "00895",
-      "ClosingPrice": 42.96
-    },
-    {
-      "Code": "00896",
-      "ClosingPrice": 21.05
-    },
-    {
-      "Code": "00897",
-      "ClosingPrice": 13.52
-    },
-    {
-      "Code": "00898",
-      "ClosingPrice": 10.78
-    },
-    {
-      "Code": "00899",
-      "ClosingPrice": 21.23
-    },
-    {
-      "Code": "00900",
       "ClosingPrice": 16.44
     },
     {
+      "Code": "00891",
+      "ClosingPrice": 26.95
+    },
+    {
+      "Code": "00892",
+      "ClosingPrice": 28.02
+    },
+    {
+      "Code": "00893",
+      "ClosingPrice": 39.42
+    },
+    {
+      "Code": "00894",
+      "ClosingPrice": 34.03
+    },
+    {
+      "Code": "00895",
+      "ClosingPrice": 43.93
+    },
+    {
+      "Code": "00896",
+      "ClosingPrice": 21.31
+    },
+    {
+      "Code": "00897",
+      "ClosingPrice": 13.57
+    },
+    {
+      "Code": "00898",
+      "ClosingPrice": 10.84
+    },
+    {
+      "Code": "00899",
+      "ClosingPrice": 21.46
+    },
+    {
+      "Code": "00900",
+      "ClosingPrice": 16.67
+    },
+    {
       "Code": "00901",
-      "ClosingPrice": 27.57
+      "ClosingPrice": 28.25
     },
     {
       "Code": "00902",
-      "ClosingPrice": 10.57
+      "ClosingPrice": 10.59
     },
     {
       "Code": "00903",
-      "ClosingPrice": 17.87
+      "ClosingPrice": 18.01
     },
     {
       "Code": "00904",
-      "ClosingPrice": 30.55
+      "ClosingPrice": 30.75
     },
     {
       "Code": "00905",
-      "ClosingPrice": 20.05
+      "ClosingPrice": 20.4
     },
     {
       "Code": "00907",
-      "ClosingPrice": 15.78
+      "ClosingPrice": 15.87
     },
     {
       "Code": "00908",
-      "ClosingPrice": 15.08
+      "ClosingPrice": 15.21
     },
     {
       "Code": "00909",
-      "ClosingPrice": 28.72
+      "ClosingPrice": 29.37
     },
     {
       "Code": "00910",
-      "ClosingPrice": 51.35
+      "ClosingPrice": 51.5
     },
     {
       "Code": "00911",
-      "ClosingPrice": 43.39
+      "ClosingPrice": 44.6
     },
     {
       "Code": "00912",
-      "ClosingPrice": 25.23
+      "ClosingPrice": 25.72
     },
     {
       "Code": "00913",
-      "ClosingPrice": 35.16
+      "ClosingPrice": 35.7
     },
     {
       "Code": "00915",
-      "ClosingPrice": 27.66
-    },
-    {
-      "Code": "00916",
       "ClosingPrice": 27.9
     },
     {
+      "Code": "00916",
+      "ClosingPrice": 28.02
+    },
+    {
       "Code": "00917",
-      "ClosingPrice": 22.7
+      "ClosingPrice": 22.88
     },
     {
       "Code": "00918",
-      "ClosingPrice": 27.43
+      "ClosingPrice": 27.71
     },
     {
       "Code": "00919",
-      "ClosingPrice": 25.87
+      "ClosingPrice": 26.16
     },
     {
       "Code": "00920",
-      "ClosingPrice": 21.55
+      "ClosingPrice": 22.01
     },
     {
       "Code": "00921",
-      "ClosingPrice": 19.61
+      "ClosingPrice": 19.8
     },
     {
       "Code": "00922",
-      "ClosingPrice": 31.63
+      "ClosingPrice": 32.26
     },
     {
       "Code": "00923",
-      "ClosingPrice": 31.3
+      "ClosingPrice": 31.99
     },
     {
       "Code": "00924",
-      "ClosingPrice": 31.49
+      "ClosingPrice": 31.94
     },
     {
       "Code": "00926",
-      "ClosingPrice": 24.92
+      "ClosingPrice": 25.25
     },
     {
       "Code": "00927",
-      "ClosingPrice": 28.29
+      "ClosingPrice": 28.5
     },
     {
       "Code": "00929",
-      "ClosingPrice": 22.89
+      "ClosingPrice": 23.08
     },
     {
       "Code": "00930",
-      "ClosingPrice": 21.18
+      "ClosingPrice": 21.39
     },
     {
       "Code": "00932",
-      "ClosingPrice": 15.35
+      "ClosingPrice": 15.46
     },
     {
       "Code": "00934",
-      "ClosingPrice": 25.89
+      "ClosingPrice": 26.08
     },
     {
       "Code": "00935",
-      "ClosingPrice": 42.11
+      "ClosingPrice": 43.11
     },
     {
       "Code": "00936",
-      "ClosingPrice": 18.96
+      "ClosingPrice": 19.22
     },
     {
       "Code": "00938",
-      "ClosingPrice": 22.71
+      "ClosingPrice": 23.02
     },
     {
       "Code": "00939",
-      "ClosingPrice": 20.27
+      "ClosingPrice": 20.44
     },
     {
       "Code": "00940",
-      "ClosingPrice": 11.3
+      "ClosingPrice": 11.4
     },
     {
       "Code": "00941",
-      "ClosingPrice": 21.6
+      "ClosingPrice": 21.77
     },
     {
       "Code": "00943",
-      "ClosingPrice": 18.9
+      "ClosingPrice": 19.07
     },
     {
       "Code": "00944",
-      "ClosingPrice": 18.23
+      "ClosingPrice": 18.35
     },
     {
       "Code": "00945B",
@@ -739,11 +723,11 @@
     },
     {
       "Code": "00946",
-      "ClosingPrice": 13.25
+      "ClosingPrice": 13.38
     },
     {
       "Code": "00947",
-      "ClosingPrice": 27.13
+      "ClosingPrice": 27.25
     },
     {
       "Code": "00949",
@@ -751,283 +735,283 @@
     },
     {
       "Code": "00951",
-      "ClosingPrice": 10.77
+      "ClosingPrice": 10.83
     },
     {
       "Code": "00952",
-      "ClosingPrice": 13.74
+      "ClosingPrice": 13.95
     },
     {
       "Code": "00953B",
-      "ClosingPrice": 9.6
+      "ClosingPrice": 9.63
     },
     {
       "Code": "00954",
-      "ClosingPrice": 13.58
+      "ClosingPrice": 13.64
     },
     {
       "Code": "00956",
-      "ClosingPrice": 13.36
+      "ClosingPrice": 13.45
     },
     {
       "Code": "00960",
-      "ClosingPrice": 22.08
+      "ClosingPrice": 22.29
     },
     {
       "Code": "00961",
-      "ClosingPrice": 12.12
+      "ClosingPrice": 12.26
     },
     {
       "Code": "00962",
-      "ClosingPrice": 12.2
+      "ClosingPrice": 12.33
     },
     {
       "Code": "00963",
-      "ClosingPrice": 12.07
+      "ClosingPrice": 12.15
     },
     {
       "Code": "00964",
-      "ClosingPrice": 13.21
+      "ClosingPrice": 13.29
     },
     {
       "Code": "00965",
-      "ClosingPrice": 24.38
+      "ClosingPrice": 24.63
     },
     {
       "Code": "00971",
-      "ClosingPrice": 16.22
+      "ClosingPrice": 16.42
     },
     {
       "Code": "00972",
-      "ClosingPrice": 22.23
+      "ClosingPrice": 22.25
     },
     {
       "Code": "009800",
-      "ClosingPrice": 12.64
+      "ClosingPrice": 12.82
     },
     {
       "Code": "009801",
-      "ClosingPrice": 10.69
-    },
-    {
-      "Code": "009802",
-      "ClosingPrice": 15.38
-    },
-    {
-      "Code": "009803",
-      "ClosingPrice": 16.39
-    },
-    {
-      "Code": "009804",
-      "ClosingPrice": 17.92
-    },
-    {
-      "Code": "009805",
-      "ClosingPrice": 14.18
-    },
-    {
-      "Code": "009808",
-      "ClosingPrice": 24.79
-    },
-    {
-      "Code": "009809",
-      "ClosingPrice": 15.01
-    },
-    {
-      "Code": "00980A",
-      "ClosingPrice": 15.78
-    },
-    {
-      "Code": "009810",
-      "ClosingPrice": 20.35
-    },
-    {
-      "Code": "009811",
-      "ClosingPrice": 12.88
-    },
-    {
-      "Code": "009812",
-      "ClosingPrice": 12.59
-    },
-    {
-      "Code": "009813",
-      "ClosingPrice": 10.98
-    },
-    {
-      "Code": "009816",
-      "ClosingPrice": 12.75
-    },
-    {
-      "Code": "009817",
-      "ClosingPrice": 8.68
-    },
-    {
-      "Code": "009818",
-      "ClosingPrice": 18.56
-    },
-    {
-      "Code": "009819",
-      "ClosingPrice": 9.57
-    },
-    {
-      "Code": "00981A",
-      "ClosingPrice": 18.65
-    },
-    {
-      "Code": "00981T",
-      "ClosingPrice": 10.95
-    },
-    {
-      "Code": "009820",
-      "ClosingPrice": 9.5
-    },
-    {
-      "Code": "009821",
-      "ClosingPrice": 10.97
-    },
-    {
-      "Code": "009824",
-      "ClosingPrice": 9.27
-    },
-    {
-      "Code": "009826",
-      "ClosingPrice": 9.8
-    },
-    {
-      "Code": "009827",
-      "ClosingPrice": 9.47
-    },
-    {
-      "Code": "009828",
-      "ClosingPrice": 5.93
-    },
-    {
-      "Code": "009829",
-      "ClosingPrice": 8.3
-    },
-    {
-      "Code": "00982A",
-      "ClosingPrice": 14.97
-    },
-    {
-      "Code": "00982D",
-      "ClosingPrice": 9.55
-    },
-    {
-      "Code": "00982T",
-      "ClosingPrice": 12.65
-    },
-    {
-      "Code": "009830",
-      "ClosingPrice": 9.88
-    },
-    {
-      "Code": "009831",
-      "ClosingPrice": 8.9
-    },
-    {
-      "Code": "009832",
-      "ClosingPrice": 9.28
-    },
-    {
-      "Code": "009833",
-      "ClosingPrice": 10.21
-    },
-    {
-      "Code": "009834",
-      "ClosingPrice": 14.74
-    },
-    {
-      "Code": "009835",
-      "ClosingPrice": 14.9
-    },
-    {
-      "Code": "009836",
-      "ClosingPrice": 9.82
-    },
-    {
-      "Code": "00983A",
-      "ClosingPrice": 11.6
-    },
-    {
-      "Code": "00983D",
-      "ClosingPrice": 9.84
-    },
-    {
-      "Code": "00984A",
-      "ClosingPrice": 11.39
-    },
-    {
-      "Code": "00984D",
-      "ClosingPrice": 9.62
-    },
-    {
-      "Code": "00985A",
-      "ClosingPrice": 16
-    },
-    {
-      "Code": "00985B",
-      "ClosingPrice": 10.42
-    },
-    {
-      "Code": "00986A",
-      "ClosingPrice": 12.99
-    },
-    {
-      "Code": "00987A",
-      "ClosingPrice": 10.23
-    },
-    {
-      "Code": "00988A",
-      "ClosingPrice": 13.02
-    },
-    {
-      "Code": "00989A",
-      "ClosingPrice": 15.9
-    },
-    {
-      "Code": "00990A",
-      "ClosingPrice": 13.24
-    },
-    {
-      "Code": "00991A",
-      "ClosingPrice": 10.37
-    },
-    {
-      "Code": "00991B",
-      "ClosingPrice": 15.08
-    },
-    {
-      "Code": "00992A",
-      "ClosingPrice": 10.73
-    },
-    {
-      "Code": "00993A",
-      "ClosingPrice": 8.36
-    },
-    {
-      "Code": "00994A",
-      "ClosingPrice": 10.6
-    },
-    {
-      "Code": "00995A",
       "ClosingPrice": 10.86
     },
     {
-      "Code": "00996A",
+      "Code": "009802",
+      "ClosingPrice": 15.77
+    },
+    {
+      "Code": "009803",
+      "ClosingPrice": 16.76
+    },
+    {
+      "Code": "009804",
+      "ClosingPrice": 18.29
+    },
+    {
+      "Code": "009805",
+      "ClosingPrice": 14.43
+    },
+    {
+      "Code": "009808",
+      "ClosingPrice": 25.31
+    },
+    {
+      "Code": "009809",
+      "ClosingPrice": 15.2
+    },
+    {
+      "Code": "00980A",
+      "ClosingPrice": 16.22
+    },
+    {
+      "Code": "009810",
+      "ClosingPrice": 20.54
+    },
+    {
+      "Code": "009811",
+      "ClosingPrice": 13.05
+    },
+    {
+      "Code": "009812",
+      "ClosingPrice": 12.64
+    },
+    {
+      "Code": "009813",
+      "ClosingPrice": 11.11
+    },
+    {
+      "Code": "009816",
+      "ClosingPrice": 13.05
+    },
+    {
+      "Code": "009817",
+      "ClosingPrice": 8.74
+    },
+    {
+      "Code": "009818",
+      "ClosingPrice": 18.85
+    },
+    {
+      "Code": "009819",
+      "ClosingPrice": 9.77
+    },
+    {
+      "Code": "00981A",
+      "ClosingPrice": 19.5
+    },
+    {
+      "Code": "00981T",
+      "ClosingPrice": 11.03
+    },
+    {
+      "Code": "009820",
+      "ClosingPrice": 9.66
+    },
+    {
+      "Code": "009821",
+      "ClosingPrice": 11.01
+    },
+    {
+      "Code": "009824",
+      "ClosingPrice": 9.46
+    },
+    {
+      "Code": "009826",
+      "ClosingPrice": 9.89
+    },
+    {
+      "Code": "009827",
+      "ClosingPrice": 9.68
+    },
+    {
+      "Code": "009828",
+      "ClosingPrice": 6.05
+    },
+    {
+      "Code": "009829",
       "ClosingPrice": 8.43
     },
     {
+      "Code": "00982A",
+      "ClosingPrice": 15.38
+    },
+    {
+      "Code": "00982D",
+      "ClosingPrice": 9.56
+    },
+    {
+      "Code": "00982T",
+      "ClosingPrice": 12.74
+    },
+    {
+      "Code": "009830",
+      "ClosingPrice": 10.01
+    },
+    {
+      "Code": "009831",
+      "ClosingPrice": 9.04
+    },
+    {
+      "Code": "009832",
+      "ClosingPrice": 9.52
+    },
+    {
+      "Code": "009833",
+      "ClosingPrice": 10.33
+    },
+    {
+      "Code": "009834",
+      "ClosingPrice": 15.15
+    },
+    {
+      "Code": "009835",
+      "ClosingPrice": 15.13
+    },
+    {
+      "Code": "009836",
+      "ClosingPrice": 10
+    },
+    {
+      "Code": "00983A",
+      "ClosingPrice": 11.73
+    },
+    {
+      "Code": "00983D",
+      "ClosingPrice": 9.85
+    },
+    {
+      "Code": "00984A",
+      "ClosingPrice": 11.57
+    },
+    {
+      "Code": "00984D",
+      "ClosingPrice": 9.64
+    },
+    {
+      "Code": "00985A",
+      "ClosingPrice": 16.42
+    },
+    {
+      "Code": "00985B",
+      "ClosingPrice": 10.41
+    },
+    {
+      "Code": "00986A",
+      "ClosingPrice": 13.19
+    },
+    {
+      "Code": "00987A",
+      "ClosingPrice": 10.56
+    },
+    {
+      "Code": "00988A",
+      "ClosingPrice": 13.49
+    },
+    {
+      "Code": "00989A",
+      "ClosingPrice": 16.18
+    },
+    {
+      "Code": "00990A",
+      "ClosingPrice": 13.6
+    },
+    {
+      "Code": "00991A",
+      "ClosingPrice": 10.78
+    },
+    {
+      "Code": "00991B",
+      "ClosingPrice": 15.1
+    },
+    {
+      "Code": "00992A",
+      "ClosingPrice": 11.1
+    },
+    {
+      "Code": "00993A",
+      "ClosingPrice": 8.62
+    },
+    {
+      "Code": "00994A",
+      "ClosingPrice": 10.94
+    },
+    {
+      "Code": "00995A",
+      "ClosingPrice": 11.1
+    },
+    {
+      "Code": "00996A",
+      "ClosingPrice": 8.65
+    },
+    {
       "Code": "00997A",
-      "ClosingPrice": 9.26
+      "ClosingPrice": 9.44
     },
     {
       "Code": "00999A",
-      "ClosingPrice": 7.71
+      "ClosingPrice": 7.9
     },
     {
-      "Code": "01002T",
-      "ClosingPrice": 11.97
+      "Code": "01001T",
+      "ClosingPrice": 10.88
     },
     {
       "Code": "01004T",
@@ -1035,39 +1019,43 @@
     },
     {
       "Code": "01007T",
-      "ClosingPrice": 10.44
+      "ClosingPrice": 10.49
     },
     {
       "Code": "01009T",
-      "ClosingPrice": 5.23
+      "ClosingPrice": 5.28
     },
     {
-      "Code": "01010T",
-      "ClosingPrice": 10
+      "Code": "020012",
+      "ClosingPrice": 22.35
     },
     {
       "Code": "02001L",
-      "ClosingPrice": 63.2
+      "ClosingPrice": 66.95
     },
     {
-      "Code": "020031",
-      "ClosingPrice": 9.49
+      "Code": "020028",
+      "ClosingPrice": 15.3
     },
     {
-      "Code": "020032",
-      "ClosingPrice": 7.62
+      "Code": "020029",
+      "ClosingPrice": 16.5
+    },
+    {
+      "Code": "020030",
+      "ClosingPrice": 13.62
     },
     {
       "Code": "020034",
-      "ClosingPrice": 12.3
-    },
-    {
-      "Code": "020037",
-      "ClosingPrice": 10.4
+      "ClosingPrice": 12.2
     },
     {
       "Code": "1101",
-      "ClosingPrice": 23.45
+      "ClosingPrice": 24.25
+    },
+    {
+      "Code": "1101B",
+      "ClosingPrice": 42.65
     },
     {
       "Code": "1102",
@@ -1075,23 +1063,23 @@
     },
     {
       "Code": "1103",
-      "ClosingPrice": 12.25
+      "ClosingPrice": 12.35
     },
     {
       "Code": "1104",
-      "ClosingPrice": 25.2
+      "ClosingPrice": 25.35
     },
     {
       "Code": "1108",
-      "ClosingPrice": 10.5
+      "ClosingPrice": 10.45
     },
     {
       "Code": "1109",
-      "ClosingPrice": 11.4
+      "ClosingPrice": 11.45
     },
     {
       "Code": "1110",
-      "ClosingPrice": 14.6
+      "ClosingPrice": 15
     },
     {
       "Code": "1201",
@@ -1099,7 +1087,7 @@
     },
     {
       "Code": "1203",
-      "ClosingPrice": 40
+      "ClosingPrice": 39.95
     },
     {
       "Code": "1210",
@@ -1107,11 +1095,11 @@
     },
     {
       "Code": "1213",
-      "ClosingPrice": 6.88
+      "ClosingPrice": 6.35
     },
     {
       "Code": "1215",
-      "ClosingPrice": 107.5
+      "ClosingPrice": 108
     },
     {
       "Code": "1216",
@@ -1119,63 +1107,63 @@
     },
     {
       "Code": "1217",
-      "ClosingPrice": 9.03
+      "ClosingPrice": 9.02
     },
     {
       "Code": "1218",
-      "ClosingPrice": 11.15
+      "ClosingPrice": 11.2
     },
     {
       "Code": "1219",
-      "ClosingPrice": 11
+      "ClosingPrice": 11.05
     },
     {
       "Code": "1220",
-      "ClosingPrice": 8.98
+      "ClosingPrice": 9.07
     },
     {
       "Code": "1225",
-      "ClosingPrice": 23.3
+      "ClosingPrice": 23.35
     },
     {
       "Code": "1227",
-      "ClosingPrice": 23.05
+      "ClosingPrice": 23.1
     },
     {
       "Code": "1229",
-      "ClosingPrice": 41.95
+      "ClosingPrice": 41.9
     },
     {
       "Code": "1231",
-      "ClosingPrice": 72.6
+      "ClosingPrice": 72.8
     },
     {
       "Code": "1232",
-      "ClosingPrice": 174.5
+      "ClosingPrice": 174
     },
     {
       "Code": "1233",
-      "ClosingPrice": 28.25
+      "ClosingPrice": 28.6
     },
     {
       "Code": "1234",
-      "ClosingPrice": 31.1
+      "ClosingPrice": 31.2
     },
     {
       "Code": "1235",
-      "ClosingPrice": 32.1
+      "ClosingPrice": 31.25
     },
     {
       "Code": "1236",
-      "ClosingPrice": 25.5
+      "ClosingPrice": 26.35
     },
     {
       "Code": "1256",
-      "ClosingPrice": 166
+      "ClosingPrice": 166.5
     },
     {
       "Code": "1301",
-      "ClosingPrice": 58.2
+      "ClosingPrice": 59
     },
     {
       "Code": "1303",
@@ -1183,31 +1171,31 @@
     },
     {
       "Code": "1304",
-      "ClosingPrice": 9.76
+      "ClosingPrice": 9.71
     },
     {
       "Code": "1305",
-      "ClosingPrice": 9.44
+      "ClosingPrice": 9.45
     },
     {
       "Code": "1307",
-      "ClosingPrice": 25.35
+      "ClosingPrice": 25.5
     },
     {
       "Code": "1308",
-      "ClosingPrice": 10.65
+      "ClosingPrice": 10.75
     },
     {
       "Code": "1309",
-      "ClosingPrice": 9.92
+      "ClosingPrice": 9.9
     },
     {
       "Code": "1310",
-      "ClosingPrice": 6.64
+      "ClosingPrice": 6.73
     },
     {
       "Code": "1312",
-      "ClosingPrice": 10.15
+      "ClosingPrice": 10.4
     },
     {
       "Code": "1312A",
@@ -1215,43 +1203,43 @@
     },
     {
       "Code": "1313",
-      "ClosingPrice": 10.25
+      "ClosingPrice": 10.3
     },
     {
       "Code": "1314",
-      "ClosingPrice": 6.75
+      "ClosingPrice": 6.93
     },
     {
       "Code": "1315",
-      "ClosingPrice": 65.7
+      "ClosingPrice": 66.5
     },
     {
       "Code": "1316",
-      "ClosingPrice": 8.14
+      "ClosingPrice": 8.13
     },
     {
       "Code": "1319",
-      "ClosingPrice": 76.1
+      "ClosingPrice": 76
     },
     {
       "Code": "1321",
-      "ClosingPrice": 34.1
+      "ClosingPrice": 34.35
     },
     {
       "Code": "1323",
-      "ClosingPrice": 22.6
+      "ClosingPrice": 22.45
     },
     {
       "Code": "1324",
-      "ClosingPrice": 8.78
+      "ClosingPrice": 8.63
     },
     {
       "Code": "1325",
-      "ClosingPrice": 25.6
+      "ClosingPrice": 28.15
     },
     {
       "Code": "1326",
-      "ClosingPrice": 59.4
+      "ClosingPrice": 60.1
     },
     {
       "Code": "1337",
@@ -1263,19 +1251,23 @@
     },
     {
       "Code": "1339",
-      "ClosingPrice": 38.55
+      "ClosingPrice": 38.1
     },
     {
       "Code": "1340",
-      "ClosingPrice": 3.94
+      "ClosingPrice": 3.93
+    },
+    {
+      "Code": "1341",
+      "ClosingPrice": 63.3
     },
     {
       "Code": "1342",
-      "ClosingPrice": 91.6
+      "ClosingPrice": 91.3
     },
     {
       "Code": "1402",
-      "ClosingPrice": 26.55
+      "ClosingPrice": 26.65
     },
     {
       "Code": "1409",
@@ -1283,23 +1275,23 @@
     },
     {
       "Code": "1410",
-      "ClosingPrice": 20.3
+      "ClosingPrice": 20.45
     },
     {
       "Code": "1413",
-      "ClosingPrice": 8.59
+      "ClosingPrice": 8.97
     },
     {
       "Code": "1414",
-      "ClosingPrice": 18.45
+      "ClosingPrice": 18.7
     },
     {
       "Code": "1416",
-      "ClosingPrice": 13.7
+      "ClosingPrice": 13.45
     },
     {
       "Code": "1417",
-      "ClosingPrice": 7.09
+      "ClosingPrice": 7.1
     },
     {
       "Code": "1418",
@@ -1307,79 +1299,87 @@
     },
     {
       "Code": "1419",
-      "ClosingPrice": 55
+      "ClosingPrice": 55.3
     },
     {
       "Code": "1423",
-      "ClosingPrice": 32.3
+      "ClosingPrice": 33.75
     },
     {
       "Code": "1432",
-      "ClosingPrice": 13.75
+      "ClosingPrice": 14.2
     },
     {
       "Code": "1434",
       "ClosingPrice": 15.2
     },
     {
+      "Code": "1435",
+      "ClosingPrice": 15
+    },
+    {
       "Code": "1436",
-      "ClosingPrice": 33
+      "ClosingPrice": 33.35
     },
     {
       "Code": "1437",
-      "ClosingPrice": 30.1
+      "ClosingPrice": 30.25
     },
     {
       "Code": "1438",
-      "ClosingPrice": 19.9
+      "ClosingPrice": 20
+    },
+    {
+      "Code": "1439",
+      "ClosingPrice": 29.4
     },
     {
       "Code": "1440",
-      "ClosingPrice": 10.7
+      "ClosingPrice": 10.75
     },
     {
       "Code": "1441",
-      "ClosingPrice": 7.5
+      "ClosingPrice": 7.48
     },
     {
       "Code": "1442",
-      "ClosingPrice": 24.5
+      "ClosingPrice": 24.6
     },
     {
       "Code": "1443",
-      "ClosingPrice": 21.95
+      "ClosingPrice": 22.5
     },
     {
       "Code": "1444",
-      "ClosingPrice": 5.93
+      "ClosingPrice": 5.91
     },
     {
       "Code": "1445",
-      "ClosingPrice": 9.09
+      "ClosingPrice": 9.11
     },
     {
       "Code": "1446",
-      "ClosingPrice": 12.35
+      "ClosingPrice": 12.25
     },
     {
       "Code": "1447",
-      "ClosingPrice": 5.92
+      "ClosingPrice": 5.87
     },
     {
       "Code": "1449",
-      "ClosingPrice": 10
+      "ClosingPrice": 10.05
     },
     {
       "Code": "1451",
-      "ClosingPrice": 16.7
+      "ClosingPrice": 16.75
     },
     {
       "Code": "1452",
-      "ClosingPrice": 9.93
+      "ClosingPrice": 9.99
     },
     {
       "Code": "1453",
-      "ClosingPrice": 9.95
+      "ClosingPrice": 9.99
     },
     {
       "Code": "1454",
@@ -1387,19 +1387,19 @@
     },
     {
       "Code": "1455",
-      "ClosingPrice": 7.8
+      "ClosingPrice": 7.86
     },
     {
       "Code": "1456",
-      "ClosingPrice": 13.8
+      "ClosingPrice": 14.15
     },
     {
       "Code": "1457",
-      "ClosingPrice": 12.75
+      "ClosingPrice": 12.8
     },
     {
       "Code": "1459",
-      "ClosingPrice": 16
+      "ClosingPrice": 16.1
     },
     {
       "Code": "1460",
@@ -1407,7 +1407,7 @@
     },
     {
       "Code": "1463",
-      "ClosingPrice": 17.35
+      "ClosingPrice": 17.25
     },
     {
       "Code": "1464",
@@ -1415,43 +1415,43 @@
     },
     {
       "Code": "1465",
-      "ClosingPrice": 10.15
+      "ClosingPrice": 10.1
     },
     {
       "Code": "1466",
-      "ClosingPrice": 13.4
+      "ClosingPrice": 13.5
     },
     {
       "Code": "1467",
-      "ClosingPrice": 7.17
+      "ClosingPrice": 7.18
     },
     {
       "Code": "1468",
-      "ClosingPrice": 13.3
+      "ClosingPrice": 13.35
     },
     {
       "Code": "1470",
-      "ClosingPrice": 23
+      "ClosingPrice": 22.3
     },
     {
       "Code": "1471",
-      "ClosingPrice": 7.09
+      "ClosingPrice": 7.08
     },
     {
       "Code": "1472",
-      "ClosingPrice": 87.7
+      "ClosingPrice": 87.5
     },
     {
       "Code": "1473",
-      "ClosingPrice": 14.65
+      "ClosingPrice": 14.8
     },
     {
       "Code": "1474",
-      "ClosingPrice": 9.74
+      "ClosingPrice": 9.77
     },
     {
       "Code": "1475",
-      "ClosingPrice": 23.15
+      "ClosingPrice": 23
     },
     {
       "Code": "1476",
@@ -1459,15 +1459,15 @@
     },
     {
       "Code": "1477",
-      "ClosingPrice": 290.5
+      "ClosingPrice": 292
     },
     {
       "Code": "1503",
-      "ClosingPrice": 168
+      "ClosingPrice": 172
     },
     {
       "Code": "1504",
-      "ClosingPrice": 59.3
+      "ClosingPrice": 59.8
     },
     {
       "Code": "1506",
@@ -1475,11 +1475,11 @@
     },
     {
       "Code": "1512",
-      "ClosingPrice": 5.03
+      "ClosingPrice": 5.07
     },
     {
       "Code": "1513",
-      "ClosingPrice": 139
+      "ClosingPrice": 139.5
     },
     {
       "Code": "1514",
@@ -1491,31 +1491,27 @@
     },
     {
       "Code": "1516",
-      "ClosingPrice": 18.6
+      "ClosingPrice": 18.75
     },
     {
       "Code": "1517",
-      "ClosingPrice": 10.1
+      "ClosingPrice": 10.2
     },
     {
       "Code": "1519",
-      "ClosingPrice": 590
-    },
-    {
-      "Code": "1521",
-      "ClosingPrice": 23.8
+      "ClosingPrice": 611
     },
     {
       "Code": "1522",
-      "ClosingPrice": 21.65
+      "ClosingPrice": 21.8
     },
     {
       "Code": "1524",
-      "ClosingPrice": 24.75
+      "ClosingPrice": 24.7
     },
     {
       "Code": "1525",
-      "ClosingPrice": 61.6
+      "ClosingPrice": 64.6
     },
     {
       "Code": "1526",
@@ -1523,11 +1519,11 @@
     },
     {
       "Code": "1527",
-      "ClosingPrice": 26.15
+      "ClosingPrice": 26.45
     },
     {
       "Code": "1528",
-      "ClosingPrice": 18.7
+      "ClosingPrice": 18.85
     },
     {
       "Code": "1529",
@@ -1535,7 +1531,7 @@
     },
     {
       "Code": "1530",
-      "ClosingPrice": 24.9
+      "ClosingPrice": 25.2
     },
     {
       "Code": "1531",
@@ -1543,27 +1539,27 @@
     },
     {
       "Code": "1532",
-      "ClosingPrice": 21.05
+      "ClosingPrice": 21.15
     },
     {
       "Code": "1533",
-      "ClosingPrice": 21.6
+      "ClosingPrice": 21.85
     },
     {
       "Code": "1535",
-      "ClosingPrice": 42.1
+      "ClosingPrice": 42.3
     },
     {
       "Code": "1536",
-      "ClosingPrice": 38.35
+      "ClosingPrice": 42.15
     },
     {
       "Code": "1537",
-      "ClosingPrice": 112
+      "ClosingPrice": 112.5
     },
     {
       "Code": "1539",
-      "ClosingPrice": 12.45
+      "ClosingPrice": 12.65
     },
     {
       "Code": "1540",
@@ -1571,19 +1567,19 @@
     },
     {
       "Code": "1541",
-      "ClosingPrice": 18.35
+      "ClosingPrice": 18.6
     },
     {
       "Code": "1558",
-      "ClosingPrice": 102
+      "ClosingPrice": 101.5
     },
     {
       "Code": "1560",
-      "ClosingPrice": 572
+      "ClosingPrice": 573
     },
     {
       "Code": "1563",
-      "ClosingPrice": 52.1
+      "ClosingPrice": 53
     },
     {
       "Code": "1568",
@@ -1591,51 +1587,51 @@
     },
     {
       "Code": "1582",
-      "ClosingPrice": 57.1
+      "ClosingPrice": 57.4
     },
     {
       "Code": "1583",
-      "ClosingPrice": 43.2
+      "ClosingPrice": 43.9
     },
     {
       "Code": "1587",
-      "ClosingPrice": 16.2
+      "ClosingPrice": 16.5
     },
     {
       "Code": "1590",
-      "ClosingPrice": 1005
+      "ClosingPrice": 1030
     },
     {
       "Code": "1597",
-      "ClosingPrice": 122
+      "ClosingPrice": 124
     },
     {
       "Code": "1598",
-      "ClosingPrice": 19.05
+      "ClosingPrice": 18.95
     },
     {
       "Code": "1603",
-      "ClosingPrice": 30.5
+      "ClosingPrice": 30.4
     },
     {
       "Code": "1604",
-      "ClosingPrice": 20.95
+      "ClosingPrice": 23
     },
     {
       "Code": "1605",
-      "ClosingPrice": 28.8
+      "ClosingPrice": 29
     },
     {
       "Code": "1608",
-      "ClosingPrice": 25.35
+      "ClosingPrice": 25.55
     },
     {
       "Code": "1609",
-      "ClosingPrice": 27.4
+      "ClosingPrice": 27.45
     },
     {
       "Code": "1611",
-      "ClosingPrice": 9.17
+      "ClosingPrice": 9.16
     },
     {
       "Code": "1612",
@@ -1643,107 +1639,107 @@
     },
     {
       "Code": "1614",
-      "ClosingPrice": 30.3
+      "ClosingPrice": 30.45
     },
     {
       "Code": "1615",
-      "ClosingPrice": 41.3
+      "ClosingPrice": 41.6
     },
     {
       "Code": "1616",
-      "ClosingPrice": 14.2
+      "ClosingPrice": 14.1
     },
     {
       "Code": "1617",
-      "ClosingPrice": 14.15
+      "ClosingPrice": 14.2
     },
     {
       "Code": "1618",
-      "ClosingPrice": 30.15
+      "ClosingPrice": 30.25
     },
     {
       "Code": "1623",
-      "ClosingPrice": 180.5
+      "ClosingPrice": 180
     },
     {
       "Code": "1626",
-      "ClosingPrice": 9
+      "ClosingPrice": 9.08
     },
     {
       "Code": "1702",
-      "ClosingPrice": 25.95
+      "ClosingPrice": 26
     },
     {
       "Code": "1707",
-      "ClosingPrice": 79
+      "ClosingPrice": 78.3
     },
     {
       "Code": "1708",
-      "ClosingPrice": 45.4
+      "ClosingPrice": 45.5
     },
     {
       "Code": "1709",
-      "ClosingPrice": 32.1
+      "ClosingPrice": 32.35
     },
     {
       "Code": "1710",
-      "ClosingPrice": 14.15
+      "ClosingPrice": 14.25
     },
     {
       "Code": "1711",
-      "ClosingPrice": 30.05
+      "ClosingPrice": 29.95
     },
     {
       "Code": "1712",
-      "ClosingPrice": 39.65
+      "ClosingPrice": 39.8
     },
     {
       "Code": "1713",
-      "ClosingPrice": 39.3
+      "ClosingPrice": 39.65
     },
     {
       "Code": "1714",
-      "ClosingPrice": 11.95
+      "ClosingPrice": 12.1
     },
     {
       "Code": "1717",
-      "ClosingPrice": 46.2
+      "ClosingPrice": 46.8
     },
     {
       "Code": "1718",
-      "ClosingPrice": 7.55
+      "ClosingPrice": 7.51
     },
     {
       "Code": "1720",
-      "ClosingPrice": 55.3
+      "ClosingPrice": 55.1
     },
     {
       "Code": "1721",
-      "ClosingPrice": 13.8
+      "ClosingPrice": 14
     },
     {
       "Code": "1722",
-      "ClosingPrice": 35.9
+      "ClosingPrice": 36.05
     },
     {
       "Code": "1723",
-      "ClosingPrice": 69.4
+      "ClosingPrice": 69.9
     },
     {
       "Code": "1725",
-      "ClosingPrice": 27.35
+      "ClosingPrice": 27
     },
     {
       "Code": "1726",
-      "ClosingPrice": 73.5
+      "ClosingPrice": 74
     },
     {
       "Code": "1727",
-      "ClosingPrice": 54.4
+      "ClosingPrice": 53.9
     },
     {
       "Code": "1730",
-      "ClosingPrice": 50.1
+      "ClosingPrice": 50.2
     },
     {
       "Code": "1731",
@@ -1751,23 +1747,23 @@
     },
     {
       "Code": "1732",
-      "ClosingPrice": 23
+      "ClosingPrice": 24.9
     },
     {
       "Code": "1733",
-      "ClosingPrice": 31.3
+      "ClosingPrice": 31.65
     },
     {
       "Code": "1734",
-      "ClosingPrice": 27.75
+      "ClosingPrice": 27.9
     },
     {
       "Code": "1735",
-      "ClosingPrice": 17
+      "ClosingPrice": 16.45
     },
     {
       "Code": "1736",
-      "ClosingPrice": 115
+      "ClosingPrice": 111
     },
     {
       "Code": "1737",
@@ -1775,15 +1771,15 @@
     },
     {
       "Code": "1752",
-      "ClosingPrice": 28.2
+      "ClosingPrice": 28.4
     },
     {
       "Code": "1760",
-      "ClosingPrice": 48.8
+      "ClosingPrice": 53.1
     },
     {
       "Code": "1762",
-      "ClosingPrice": 27.65
+      "ClosingPrice": 28.9
     },
     {
       "Code": "1773",
@@ -1791,15 +1787,15 @@
     },
     {
       "Code": "1776",
-      "ClosingPrice": 15.55
+      "ClosingPrice": 15.65
     },
     {
       "Code": "1783",
-      "ClosingPrice": 34.85
+      "ClosingPrice": 35
     },
     {
       "Code": "1786",
-      "ClosingPrice": 44.25
+      "ClosingPrice": 43.5
     },
     {
       "Code": "1789",
@@ -1807,7 +1803,7 @@
     },
     {
       "Code": "1795",
-      "ClosingPrice": 183
+      "ClosingPrice": 183.5
     },
     {
       "Code": "1802",
@@ -1815,19 +1811,19 @@
     },
     {
       "Code": "1805",
-      "ClosingPrice": 9.69
+      "ClosingPrice": 9.73
     },
     {
       "Code": "1806",
-      "ClosingPrice": 6.04
+      "ClosingPrice": 6.02
     },
     {
       "Code": "1808",
-      "ClosingPrice": 37.7
+      "ClosingPrice": 38.4
     },
     {
       "Code": "1809",
-      "ClosingPrice": 27.2
+      "ClosingPrice": 27.65
     },
     {
       "Code": "1810",
@@ -1835,43 +1831,47 @@
     },
     {
       "Code": "1817",
-      "ClosingPrice": 39.1
+      "ClosingPrice": 39.25
     },
     {
       "Code": "1903",
-      "ClosingPrice": 40.2
+      "ClosingPrice": 40.25
     },
     {
       "Code": "1904",
-      "ClosingPrice": 18.85
+      "ClosingPrice": 18.95
     },
     {
       "Code": "1905",
-      "ClosingPrice": 9.31
+      "ClosingPrice": 9.33
     },
     {
       "Code": "1906",
-      "ClosingPrice": 9.14
+      "ClosingPrice": 9.18
     },
     {
       "Code": "1907",
-      "ClosingPrice": 24
+      "ClosingPrice": 24.2
     },
     {
       "Code": "1909",
-      "ClosingPrice": 8.02
+      "ClosingPrice": 8.1
     },
     {
       "Code": "2002",
       "ClosingPrice": 17.35
     },
     {
+      "Code": "2002A",
+      "ClosingPrice": 36.7
+    },
+    {
       "Code": "2006",
-      "ClosingPrice": 89.5
+      "ClosingPrice": 88.9
     },
     {
       "Code": "2007",
-      "ClosingPrice": 5.18
+      "ClosingPrice": 5.15
     },
     {
       "Code": "2008",
@@ -1879,51 +1879,55 @@
     },
     {
       "Code": "2009",
-      "ClosingPrice": 28.35
+      "ClosingPrice": 28.25
     },
     {
       "Code": "2010",
-      "ClosingPrice": 21.7
-    },
-    {
-      "Code": "2012",
-      "ClosingPrice": 13.5
-    },
-    {
-      "Code": "2013",
-      "ClosingPrice": 38.55
-    },
-    {
-      "Code": "2014",
-      "ClosingPrice": 12.65
-    },
-    {
-      "Code": "2015",
-      "ClosingPrice": 59.4
-    },
-    {
-      "Code": "2017",
-      "ClosingPrice": 6.96
-    },
-    {
-      "Code": "2020",
       "ClosingPrice": 21.9
     },
     {
+      "Code": "2012",
+      "ClosingPrice": 13.65
+    },
+    {
+      "Code": "2013",
+      "ClosingPrice": 38.95
+    },
+    {
+      "Code": "2014",
+      "ClosingPrice": 12.7
+    },
+    {
+      "Code": "2015",
+      "ClosingPrice": 60
+    },
+    {
+      "Code": "2017",
+      "ClosingPrice": 6.92
+    },
+    {
+      "Code": "2020",
+      "ClosingPrice": 22
+    },
+    {
       "Code": "2022",
-      "ClosingPrice": 5.4
+      "ClosingPrice": 5.42
     },
     {
       "Code": "2023",
-      "ClosingPrice": 13.85
+      "ClosingPrice": 13.95
+    },
+    {
+      "Code": "2024",
+      "ClosingPrice": 12.5
     },
     {
       "Code": "2025",
-      "ClosingPrice": 8.41
+      "ClosingPrice": 8.61
     },
     {
       "Code": "2027",
-      "ClosingPrice": 46.9
+      "ClosingPrice": 46.85
     },
     {
       "Code": "2028",
@@ -1931,15 +1935,15 @@
     },
     {
       "Code": "2029",
-      "ClosingPrice": 21.75
+      "ClosingPrice": 21.8
     },
     {
       "Code": "2030",
-      "ClosingPrice": 24.5
+      "ClosingPrice": 24.75
     },
     {
       "Code": "2031",
-      "ClosingPrice": 42.2
+      "ClosingPrice": 42.45
     },
     {
       "Code": "2032",
@@ -1947,67 +1951,67 @@
     },
     {
       "Code": "2033",
-      "ClosingPrice": 67.6
+      "ClosingPrice": 71
     },
     {
       "Code": "2034",
-      "ClosingPrice": 19.6
+      "ClosingPrice": 19.65
     },
     {
       "Code": "2038",
-      "ClosingPrice": 9.13
+      "ClosingPrice": 9.14
     },
     {
       "Code": "2049",
-      "ClosingPrice": 379
+      "ClosingPrice": 394.5
     },
     {
       "Code": "2059",
-      "ClosingPrice": 5220
+      "ClosingPrice": 5525
     },
     {
       "Code": "2062",
-      "ClosingPrice": 16.45
+      "ClosingPrice": 16.4
     },
     {
       "Code": "2069",
-      "ClosingPrice": 23.15
+      "ClosingPrice": 23.3
     },
     {
       "Code": "2072",
-      "ClosingPrice": 81.7
+      "ClosingPrice": 81.2
     },
     {
       "Code": "2101",
-      "ClosingPrice": 24.9
+      "ClosingPrice": 25.2
     },
     {
       "Code": "2102",
-      "ClosingPrice": 12.65
+      "ClosingPrice": 13.1
     },
     {
       "Code": "2103",
-      "ClosingPrice": 20
+      "ClosingPrice": 20.4
     },
     {
       "Code": "2104",
-      "ClosingPrice": 7.89
+      "ClosingPrice": 7.98
     },
     {
       "Code": "2105",
-      "ClosingPrice": 27.7
+      "ClosingPrice": 29.95
     },
     {
       "Code": "2106",
-      "ClosingPrice": 13.25
+      "ClosingPrice": 13.4
     },
     {
       "Code": "2107",
-      "ClosingPrice": 27.5
+      "ClosingPrice": 27.7
     },
     {
       "Code": "2108",
-      "ClosingPrice": 24.45
+      "ClosingPrice": 24.8
     },
     {
       "Code": "2109",
@@ -2015,199 +2019,203 @@
     },
     {
       "Code": "2114",
-      "ClosingPrice": 87
+      "ClosingPrice": 86.7
     },
     {
       "Code": "2115",
-      "ClosingPrice": 22.35
+      "ClosingPrice": 22.3
     },
     {
       "Code": "2201",
-      "ClosingPrice": 23.8
+      "ClosingPrice": 23.85
     },
     {
       "Code": "2204",
-      "ClosingPrice": 46.8
+      "ClosingPrice": 47.1
     },
     {
       "Code": "2206",
-      "ClosingPrice": 60.4
+      "ClosingPrice": 60.1
     },
     {
       "Code": "2207",
-      "ClosingPrice": 564
+      "ClosingPrice": 563
     },
     {
       "Code": "2208",
-      "ClosingPrice": 16.65
+      "ClosingPrice": 16.5
     },
     {
       "Code": "2211",
-      "ClosingPrice": 78
+      "ClosingPrice": 78.5
     },
     {
       "Code": "2227",
-      "ClosingPrice": 34
+      "ClosingPrice": 35.2
     },
     {
       "Code": "2228",
-      "ClosingPrice": 65.7
+      "ClosingPrice": 66
     },
     {
       "Code": "2231",
-      "ClosingPrice": 80
+      "ClosingPrice": 79.8
     },
     {
       "Code": "2233",
-      "ClosingPrice": 112
+      "ClosingPrice": 113.5
     },
     {
       "Code": "2236",
-      "ClosingPrice": 79.7
+      "ClosingPrice": 80
     },
     {
       "Code": "2237",
-      "ClosingPrice": 17.6
+      "ClosingPrice": 18.1
     },
     {
       "Code": "2239",
-      "ClosingPrice": 13.3
+      "ClosingPrice": 13.1
     },
     {
       "Code": "2241",
-      "ClosingPrice": 25.65
+      "ClosingPrice": 26.35
     },
     {
       "Code": "2243",
-      "ClosingPrice": 25.75
+      "ClosingPrice": 26.05
     },
     {
       "Code": "2247",
-      "ClosingPrice": 204
+      "ClosingPrice": 205
     },
     {
       "Code": "2248",
-      "ClosingPrice": 50
+      "ClosingPrice": 50.2
     },
     {
       "Code": "2250",
-      "ClosingPrice": 42.1
+      "ClosingPrice": 42.65
     },
     {
       "Code": "2254",
-      "ClosingPrice": 137
+      "ClosingPrice": 141
     },
     {
       "Code": "2258",
-      "ClosingPrice": 25.9
+      "ClosingPrice": 26
     },
     {
       "Code": "2301",
-      "ClosingPrice": 201
+      "ClosingPrice": 215
     },
     {
       "Code": "2302",
-      "ClosingPrice": 30.8
+      "ClosingPrice": 30.9
     },
     {
       "Code": "2303",
-      "ClosingPrice": 82.1
+      "ClosingPrice": 82.3
     },
     {
       "Code": "2305",
-      "ClosingPrice": 30.95
+      "ClosingPrice": 31.25
     },
     {
       "Code": "2308",
-      "ClosingPrice": 990
+      "ClosingPrice": 1035
     },
     {
       "Code": "2312",
-      "ClosingPrice": 24.2
+      "ClosingPrice": 24.6
     },
     {
       "Code": "2313",
-      "ClosingPrice": 171
+      "ClosingPrice": 178.5
     },
     {
       "Code": "2316",
-      "ClosingPrice": 143
+      "ClosingPrice": 157
     },
     {
       "Code": "2317",
-      "ClosingPrice": 219.5
+      "ClosingPrice": 225
     },
     {
       "Code": "2321",
-      "ClosingPrice": 33.5
+      "ClosingPrice": 33.3
     },
     {
       "Code": "2323",
-      "ClosingPrice": 11.3
+      "ClosingPrice": 10.85
     },
     {
       "Code": "2324",
-      "ClosingPrice": 25.95
+      "ClosingPrice": 26
     },
     {
       "Code": "2327",
-      "ClosingPrice": 319
+      "ClosingPrice": 323
     },
     {
       "Code": "2328",
-      "ClosingPrice": 43.4
+      "ClosingPrice": 43.95
     },
     {
       "Code": "2329",
-      "ClosingPrice": 27.45
+      "ClosingPrice": 27.2
     },
     {
       "Code": "2330",
-      "ClosingPrice": 2065
+      "ClosingPrice": 2120
     },
     {
       "Code": "2331",
-      "ClosingPrice": 14.4
+      "ClosingPrice": 14.5
     },
     {
       "Code": "2332",
-      "ClosingPrice": 19.65
+      "ClosingPrice": 19.7
     },
     {
       "Code": "2337",
-      "ClosingPrice": 59.5
+      "ClosingPrice": 59.4
     },
     {
       "Code": "2338",
-      "ClosingPrice": 31.5
+      "ClosingPrice": 31.9
     },
     {
       "Code": "2340",
-      "ClosingPrice": 27.1
+      "ClosingPrice": 26.9
     },
     {
       "Code": "2342",
-      "ClosingPrice": 29.2
+      "ClosingPrice": 28.8
     },
     {
       "Code": "2344",
-      "ClosingPrice": 100
+      "ClosingPrice": 98.1
     },
     {
       "Code": "2345",
-      "ClosingPrice": 1495
+      "ClosingPrice": 1590
     },
     {
       "Code": "2347",
-      "ClosingPrice": 73.2
+      "ClosingPrice": 73.9
     },
     {
       "Code": "2348",
-      "ClosingPrice": 55.4
+      "ClosingPrice": 55
+    },
+    {
+      "Code": "2348A",
+      "ClosingPrice": 36.65
     },
     {
       "Code": "2349",
-      "ClosingPrice": 9.51
+      "ClosingPrice": 9.03
     },
     {
       "Code": "2351",
@@ -2215,175 +2223,175 @@
     },
     {
       "Code": "2352",
-      "ClosingPrice": 27.65
+      "ClosingPrice": 27.25
     },
     {
       "Code": "2353",
-      "ClosingPrice": 28.7
+      "ClosingPrice": 28.75
     },
     {
       "Code": "2354",
-      "ClosingPrice": 47.15
+      "ClosingPrice": 47.3
     },
     {
       "Code": "2355",
-      "ClosingPrice": 58.5
+      "ClosingPrice": 58.6
     },
     {
       "Code": "2356",
-      "ClosingPrice": 39.8
+      "ClosingPrice": 40
     },
     {
       "Code": "2357",
-      "ClosingPrice": 781
+      "ClosingPrice": 785
     },
     {
       "Code": "2359",
-      "ClosingPrice": 111
+      "ClosingPrice": 122
     },
     {
       "Code": "2360",
-      "ClosingPrice": 870
+      "ClosingPrice": 894
     },
     {
       "Code": "2362",
-      "ClosingPrice": 38.35
+      "ClosingPrice": 38.55
     },
     {
       "Code": "2363",
-      "ClosingPrice": 40.8
+      "ClosingPrice": 40.7
     },
     {
       "Code": "2364",
-      "ClosingPrice": 49.5
+      "ClosingPrice": 49.1
     },
     {
       "Code": "2365",
-      "ClosingPrice": 23.4
+      "ClosingPrice": 25.7
     },
     {
       "Code": "2367",
-      "ClosingPrice": 35.65
+      "ClosingPrice": 36.4
     },
     {
       "Code": "2368",
-      "ClosingPrice": 587
+      "ClosingPrice": 612
     },
     {
       "Code": "2369",
-      "ClosingPrice": 20
+      "ClosingPrice": 19.95
     },
     {
       "Code": "2371",
-      "ClosingPrice": 25.25
+      "ClosingPrice": 25.45
     },
     {
       "Code": "2373",
-      "ClosingPrice": 53
+      "ClosingPrice": 53.8
     },
     {
       "Code": "2374",
-      "ClosingPrice": 59.5
+      "ClosingPrice": 59.7
     },
     {
       "Code": "2375",
-      "ClosingPrice": 76.9
+      "ClosingPrice": 76.6
     },
     {
       "Code": "2376",
-      "ClosingPrice": 236.5
+      "ClosingPrice": 241
     },
     {
       "Code": "2377",
-      "ClosingPrice": 128.5
+      "ClosingPrice": 128
     },
     {
       "Code": "2379",
-      "ClosingPrice": 856
+      "ClosingPrice": 830
     },
     {
       "Code": "2380",
-      "ClosingPrice": 10.15
+      "ClosingPrice": 11.15
     },
     {
       "Code": "2382",
-      "ClosingPrice": 289.5
+      "ClosingPrice": 296
     },
     {
       "Code": "2383",
-      "ClosingPrice": 3090
+      "ClosingPrice": 3250
     },
     {
       "Code": "2385",
-      "ClosingPrice": 95.9
+      "ClosingPrice": 97
     },
     {
       "Code": "2387",
-      "ClosingPrice": 25.25
+      "ClosingPrice": 25.7
     },
     {
       "Code": "2388",
-      "ClosingPrice": 49.7
+      "ClosingPrice": 53.1
     },
     {
       "Code": "2390",
-      "ClosingPrice": 9.04
+      "ClosingPrice": 9.08
     },
     {
       "Code": "2392",
-      "ClosingPrice": 27.2
+      "ClosingPrice": 26.95
     },
     {
       "Code": "2393",
-      "ClosingPrice": 59
+      "ClosingPrice": 59.5
     },
     {
       "Code": "2395",
-      "ClosingPrice": 813
+      "ClosingPrice": 807
     },
     {
       "Code": "2397",
-      "ClosingPrice": 65.8
+      "ClosingPrice": 66.9
     },
     {
       "Code": "2399",
-      "ClosingPrice": 27
+      "ClosingPrice": 26.8
     },
     {
       "Code": "2401",
-      "ClosingPrice": 19.3
+      "ClosingPrice": 19.1
     },
     {
       "Code": "2402",
-      "ClosingPrice": 39.5
+      "ClosingPrice": 39.95
     },
     {
       "Code": "2404",
-      "ClosingPrice": 899
+      "ClosingPrice": 905
     },
     {
       "Code": "2405",
-      "ClosingPrice": 14.7
+      "ClosingPrice": 14.3
     },
     {
       "Code": "2406",
-      "ClosingPrice": 24.4
+      "ClosingPrice": 24
     },
     {
       "Code": "2408",
-      "ClosingPrice": 276.5
+      "ClosingPrice": 270
     },
     {
       "Code": "2409",
-      "ClosingPrice": 21.5
+      "ClosingPrice": 21.2
     },
     {
       "Code": "2412",
-      "ClosingPrice": 169.5
+      "ClosingPrice": 170
     },
     {
       "Code": "2413",
-      "ClosingPrice": 49.7
+      "ClosingPrice": 48
     },
     {
       "Code": "2414",
@@ -2391,135 +2399,135 @@
     },
     {
       "Code": "2415",
-      "ClosingPrice": 20.9
+      "ClosingPrice": 20.65
     },
     {
       "Code": "2417",
-      "ClosingPrice": 31.25
+      "ClosingPrice": 31.3
     },
     {
       "Code": "2419",
-      "ClosingPrice": 25.05
+      "ClosingPrice": 24.65
     },
     {
       "Code": "2420",
-      "ClosingPrice": 48.3
+      "ClosingPrice": 48.9
     },
     {
       "Code": "2421",
-      "ClosingPrice": 119.5
+      "ClosingPrice": 122
     },
     {
       "Code": "2423",
-      "ClosingPrice": 61.5
+      "ClosingPrice": 60.5
     },
     {
       "Code": "2424",
-      "ClosingPrice": 9.15
+      "ClosingPrice": 9.55
     },
     {
       "Code": "2425",
-      "ClosingPrice": 19.65
+      "ClosingPrice": 19.75
     },
     {
       "Code": "2426",
-      "ClosingPrice": 54.2
+      "ClosingPrice": 52.8
     },
     {
       "Code": "2427",
-      "ClosingPrice": 20.1
+      "ClosingPrice": 19.45
     },
     {
       "Code": "2428",
-      "ClosingPrice": 157
+      "ClosingPrice": 159
     },
     {
       "Code": "2429",
-      "ClosingPrice": 23.75
+      "ClosingPrice": 23.6
     },
     {
       "Code": "2430",
-      "ClosingPrice": 15.45
+      "ClosingPrice": 15.6
     },
     {
       "Code": "2431",
-      "ClosingPrice": 9.75
+      "ClosingPrice": 9.85
     },
     {
       "Code": "2432",
-      "ClosingPrice": 27.5
+      "ClosingPrice": 27.85
     },
     {
       "Code": "2433",
-      "ClosingPrice": 37.9
+      "ClosingPrice": 38.2
     },
     {
       "Code": "2434",
-      "ClosingPrice": 30.9
+      "ClosingPrice": 31.05
     },
     {
       "Code": "2436",
-      "ClosingPrice": 46.15
+      "ClosingPrice": 45.5
     },
     {
       "Code": "2438",
-      "ClosingPrice": 13.95
+      "ClosingPrice": 13.9
     },
     {
       "Code": "2439",
-      "ClosingPrice": 61.8
+      "ClosingPrice": 60.5
     },
     {
       "Code": "2440",
-      "ClosingPrice": 12.25
+      "ClosingPrice": 12.15
     },
     {
       "Code": "2441",
-      "ClosingPrice": 88.5
+      "ClosingPrice": 89.2
     },
     {
       "Code": "2442",
-      "ClosingPrice": 11.1
-    },
-    {
-      "Code": "2444",
       "ClosingPrice": 11.2
     },
     {
+      "Code": "2444",
+      "ClosingPrice": 11.35
+    },
+    {
       "Code": "2449",
-      "ClosingPrice": 162.5
+      "ClosingPrice": 162
     },
     {
       "Code": "2450",
-      "ClosingPrice": 26.85
+      "ClosingPrice": 26.9
     },
     {
       "Code": "2451",
-      "ClosingPrice": 291.5
+      "ClosingPrice": 297.5
     },
     {
       "Code": "2453",
-      "ClosingPrice": 64.8
+      "ClosingPrice": 62
     },
     {
       "Code": "2454",
-      "ClosingPrice": 3510
+      "ClosingPrice": 3515
     },
     {
       "Code": "2455",
-      "ClosingPrice": 266.5
+      "ClosingPrice": 267.5
     },
     {
       "Code": "2457",
-      "ClosingPrice": 14.75
+      "ClosingPrice": 14.8
     },
     {
       "Code": "2458",
-      "ClosingPrice": 107.5
+      "ClosingPrice": 105.5
     },
     {
       "Code": "2459",
-      "ClosingPrice": 59.7
+      "ClosingPrice": 60.2
     },
     {
       "Code": "2460",
@@ -2527,7 +2535,7 @@
     },
     {
       "Code": "2461",
-      "ClosingPrice": 16.6
+      "ClosingPrice": 16.45
     },
     {
       "Code": "2462",
@@ -2535,59 +2543,59 @@
     },
     {
       "Code": "2464",
-      "ClosingPrice": 176
+      "ClosingPrice": 188.5
     },
     {
       "Code": "2465",
-      "ClosingPrice": 94.6
+      "ClosingPrice": 93.4
     },
     {
       "Code": "2466",
-      "ClosingPrice": 346.5
+      "ClosingPrice": 365
     },
     {
       "Code": "2467",
-      "ClosingPrice": 244.5
+      "ClosingPrice": 245
     },
     {
       "Code": "2468",
-      "ClosingPrice": 70
+      "ClosingPrice": 66.4
     },
     {
       "Code": "2471",
-      "ClosingPrice": 102
+      "ClosingPrice": 94.3
     },
     {
       "Code": "2472",
-      "ClosingPrice": 131
+      "ClosingPrice": 132.5
     },
     {
       "Code": "2474",
-      "ClosingPrice": 190
-    },
-    {
-      "Code": "2476",
-      "ClosingPrice": 83.7
-    },
-    {
-      "Code": "2477",
-      "ClosingPrice": 19.7
-    },
-    {
-      "Code": "2478",
-      "ClosingPrice": 76.2
-    },
-    {
-      "Code": "2480",
       "ClosingPrice": 200.5
     },
     {
+      "Code": "2476",
+      "ClosingPrice": 84.7
+    },
+    {
+      "Code": "2477",
+      "ClosingPrice": 20.25
+    },
+    {
+      "Code": "2478",
+      "ClosingPrice": 76.8
+    },
+    {
+      "Code": "2480",
+      "ClosingPrice": 203
+    },
+    {
       "Code": "2481",
-      "ClosingPrice": 83.5
+      "ClosingPrice": 83.7
     },
     {
       "Code": "2482",
-      "ClosingPrice": 14
+      "ClosingPrice": 13.9
     },
     {
       "Code": "2483",
@@ -2595,59 +2603,59 @@
     },
     {
       "Code": "2484",
-      "ClosingPrice": 47.55
+      "ClosingPrice": 48.35
     },
     {
       "Code": "2485",
-      "ClosingPrice": 38
+      "ClosingPrice": 35.05
     },
     {
       "Code": "2486",
-      "ClosingPrice": 115
+      "ClosingPrice": 117.5
     },
     {
       "Code": "2488",
-      "ClosingPrice": 47
+      "ClosingPrice": 47.25
     },
     {
       "Code": "2489",
-      "ClosingPrice": 27.85
+      "ClosingPrice": 28.05
     },
     {
       "Code": "2491",
-      "ClosingPrice": 25.8
+      "ClosingPrice": 25.1
     },
     {
       "Code": "2492",
-      "ClosingPrice": 205.5
+      "ClosingPrice": 211
     },
     {
       "Code": "2493",
-      "ClosingPrice": 109
+      "ClosingPrice": 111
     },
     {
       "Code": "2495",
-      "ClosingPrice": 29.8
+      "ClosingPrice": 29.55
     },
     {
       "Code": "2496",
-      "ClosingPrice": 49.3
+      "ClosingPrice": 49.4
     },
     {
       "Code": "2497",
-      "ClosingPrice": 33.95
+      "ClosingPrice": 34.5
     },
     {
       "Code": "2498",
-      "ClosingPrice": 32.4
+      "ClosingPrice": 32.85
     },
     {
       "Code": "2501",
-      "ClosingPrice": 22.4
+      "ClosingPrice": 22.55
     },
     {
       "Code": "2504",
-      "ClosingPrice": 33
+      "ClosingPrice": 33.5
     },
     {
       "Code": "2505",
@@ -2655,31 +2663,31 @@
     },
     {
       "Code": "2506",
-      "ClosingPrice": 8.16
+      "ClosingPrice": 8.19
     },
     {
       "Code": "2509",
-      "ClosingPrice": 12
+      "ClosingPrice": 12.05
     },
     {
       "Code": "2511",
-      "ClosingPrice": 7.58
+      "ClosingPrice": 7.63
     },
     {
       "Code": "2514",
-      "ClosingPrice": 9.42
+      "ClosingPrice": 9.43
     },
     {
       "Code": "2515",
-      "ClosingPrice": 9.15
+      "ClosingPrice": 9.19
     },
     {
       "Code": "2516",
-      "ClosingPrice": 14.75
+      "ClosingPrice": 14.6
     },
     {
       "Code": "2520",
-      "ClosingPrice": 30.1
+      "ClosingPrice": 30.75
     },
     {
       "Code": "2524",
@@ -2687,71 +2695,71 @@
     },
     {
       "Code": "2527",
-      "ClosingPrice": 35.05
+      "ClosingPrice": 35.35
     },
     {
       "Code": "2528",
-      "ClosingPrice": 17.2
+      "ClosingPrice": 17.45
     },
     {
       "Code": "2530",
-      "ClosingPrice": 17.6
+      "ClosingPrice": 17.45
     },
     {
       "Code": "2534",
-      "ClosingPrice": 15.5
+      "ClosingPrice": 15.35
     },
     {
       "Code": "2535",
-      "ClosingPrice": 92.8
+      "ClosingPrice": 92.6
     },
     {
       "Code": "2536",
-      "ClosingPrice": 17.65
+      "ClosingPrice": 17.8
     },
     {
       "Code": "2537",
-      "ClosingPrice": 9.62
+      "ClosingPrice": 9.65
     },
     {
       "Code": "2538",
-      "ClosingPrice": 6.73
+      "ClosingPrice": 6.75
     },
     {
       "Code": "2539",
-      "ClosingPrice": 27.95
+      "ClosingPrice": 28.45
     },
     {
       "Code": "2540",
-      "ClosingPrice": 48.8
+      "ClosingPrice": 48.85
     },
     {
       "Code": "2542",
-      "ClosingPrice": 37.6
+      "ClosingPrice": 38.25
     },
     {
       "Code": "2543",
-      "ClosingPrice": 26.75
+      "ClosingPrice": 27.3
     },
     {
       "Code": "2545",
-      "ClosingPrice": 30.2
+      "ClosingPrice": 30.65
     },
     {
       "Code": "2546",
-      "ClosingPrice": 89.8
+      "ClosingPrice": 91.1
     },
     {
       "Code": "2547",
-      "ClosingPrice": 8.76
+      "ClosingPrice": 8.83
     },
     {
       "Code": "2548",
-      "ClosingPrice": 115
+      "ClosingPrice": 117.5
     },
     {
       "Code": "2597",
-      "ClosingPrice": 193.5
+      "ClosingPrice": 202
     },
     {
       "Code": "2601",
@@ -2759,43 +2767,43 @@
     },
     {
       "Code": "2603",
-      "ClosingPrice": 256.5
+      "ClosingPrice": 256
     },
     {
       "Code": "2605",
-      "ClosingPrice": 31.95
+      "ClosingPrice": 32.6
     },
     {
       "Code": "2606",
-      "ClosingPrice": 66.5
+      "ClosingPrice": 67.7
     },
     {
       "Code": "2607",
-      "ClosingPrice": 56
+      "ClosingPrice": 55.4
     },
     {
       "Code": "2608",
-      "ClosingPrice": 26.8
+      "ClosingPrice": 27.05
     },
     {
       "Code": "2609",
-      "ClosingPrice": 60.2
+      "ClosingPrice": 60.4
     },
     {
       "Code": "2610",
-      "ClosingPrice": 21.05
+      "ClosingPrice": 20.95
     },
     {
       "Code": "2611",
-      "ClosingPrice": 13.55
+      "ClosingPrice": 13.65
     },
     {
       "Code": "2612",
-      "ClosingPrice": 53.1
+      "ClosingPrice": 53.4
     },
     {
       "Code": "2613",
-      "ClosingPrice": 19.75
+      "ClosingPrice": 19.9
     },
     {
       "Code": "2614",
@@ -2803,11 +2811,11 @@
     },
     {
       "Code": "2615",
-      "ClosingPrice": 102.5
+      "ClosingPrice": 103
     },
     {
       "Code": "2616",
-      "ClosingPrice": 10.4
+      "ClosingPrice": 10.35
     },
     {
       "Code": "2617",
@@ -2815,11 +2823,11 @@
     },
     {
       "Code": "2618",
-      "ClosingPrice": 45.7
+      "ClosingPrice": 45.6
     },
     {
       "Code": "2630",
-      "ClosingPrice": 31
+      "ClosingPrice": 30.95
     },
     {
       "Code": "2633",
@@ -2827,15 +2835,15 @@
     },
     {
       "Code": "2634",
-      "ClosingPrice": 56.9
+      "ClosingPrice": 56.1
     },
     {
       "Code": "2636",
-      "ClosingPrice": 69.9
+      "ClosingPrice": 69.3
     },
     {
       "Code": "2637",
-      "ClosingPrice": 87.6
+      "ClosingPrice": 88.2
     },
     {
       "Code": "2642",
@@ -2843,23 +2851,23 @@
     },
     {
       "Code": "2645",
-      "ClosingPrice": 178
+      "ClosingPrice": 173
     },
     {
       "Code": "2646",
-      "ClosingPrice": 17.1
+      "ClosingPrice": 17.15
     },
     {
       "Code": "2701",
-      "ClosingPrice": 9.92
+      "ClosingPrice": 9.99
     },
     {
       "Code": "2702",
-      "ClosingPrice": 10.6
+      "ClosingPrice": 10.75
     },
     {
       "Code": "2704",
-      "ClosingPrice": 40.1
+      "ClosingPrice": 40.05
     },
     {
       "Code": "2705",
@@ -2867,11 +2875,11 @@
     },
     {
       "Code": "2706",
-      "ClosingPrice": 11.55
+      "ClosingPrice": 11.65
     },
     {
       "Code": "2707",
-      "ClosingPrice": 163
+      "ClosingPrice": 164
     },
     {
       "Code": "2712",
@@ -2879,15 +2887,15 @@
     },
     {
       "Code": "2722",
-      "ClosingPrice": 18.7
+      "ClosingPrice": 18.75
     },
     {
       "Code": "2723",
-      "ClosingPrice": 60.9
+      "ClosingPrice": 61.5
     },
     {
       "Code": "2727",
-      "ClosingPrice": 221.5
+      "ClosingPrice": 222
     },
     {
       "Code": "2731",
@@ -2895,31 +2903,31 @@
     },
     {
       "Code": "2739",
-      "ClosingPrice": 30.9
+      "ClosingPrice": 31.2
     },
     {
       "Code": "2748",
-      "ClosingPrice": 30.5
+      "ClosingPrice": 30.65
     },
     {
       "Code": "2753",
-      "ClosingPrice": 169.5
+      "ClosingPrice": 170
     },
     {
       "Code": "2762",
-      "ClosingPrice": 75.5
+      "ClosingPrice": 75.4
     },
     {
       "Code": "2801",
-      "ClosingPrice": 23
+      "ClosingPrice": 22.95
     },
     {
       "Code": "2812",
-      "ClosingPrice": 15
+      "ClosingPrice": 15.15
     },
     {
       "Code": "2816",
-      "ClosingPrice": 37.2
+      "ClosingPrice": 37.75
     },
     {
       "Code": "2820",
@@ -2927,11 +2935,11 @@
     },
     {
       "Code": "2832",
-      "ClosingPrice": 49.55
+      "ClosingPrice": 49.95
     },
     {
       "Code": "2834",
-      "ClosingPrice": 15.55
+      "ClosingPrice": 15.6
     },
     {
       "Code": "2836",
@@ -2939,11 +2947,11 @@
     },
     {
       "Code": "2836A",
-      "ClosingPrice": 23.35
+      "ClosingPrice": 23.05
     },
     {
       "Code": "2838",
-      "ClosingPrice": 17.6
+      "ClosingPrice": 17.85
     },
     {
       "Code": "2838A",
@@ -2951,35 +2959,35 @@
     },
     {
       "Code": "2845",
-      "ClosingPrice": 11.35
+      "ClosingPrice": 11.4
     },
     {
       "Code": "2849",
-      "ClosingPrice": 19.95
+      "ClosingPrice": 20
     },
     {
       "Code": "2850",
-      "ClosingPrice": 140
+      "ClosingPrice": 142.5
     },
     {
       "Code": "2851",
-      "ClosingPrice": 44
+      "ClosingPrice": 46.1
     },
     {
       "Code": "2852",
-      "ClosingPrice": 28
+      "ClosingPrice": 28.1
     },
     {
       "Code": "2855",
-      "ClosingPrice": 47.25
+      "ClosingPrice": 48.55
     },
     {
       "Code": "2880",
-      "ClosingPrice": 35.45
+      "ClosingPrice": 36.65
     },
     {
       "Code": "2881",
-      "ClosingPrice": 125.5
+      "ClosingPrice": 124.5
     },
     {
       "Code": "2881A",
@@ -2991,11 +2999,11 @@
     },
     {
       "Code": "2881C",
-      "ClosingPrice": 50.6
+      "ClosingPrice": 50.7
     },
     {
       "Code": "2882",
-      "ClosingPrice": 94.2
+      "ClosingPrice": 95.5
     },
     {
       "Code": "2882A",
@@ -3003,11 +3011,11 @@
     },
     {
       "Code": "2882B",
-      "ClosingPrice": 58.8
+      "ClosingPrice": 58.7
     },
     {
       "Code": "2883",
-      "ClosingPrice": 28.05
+      "ClosingPrice": 28.65
     },
     {
       "Code": "2883B",
@@ -3015,11 +3023,11 @@
     },
     {
       "Code": "2884",
-      "ClosingPrice": 37
+      "ClosingPrice": 36.7
     },
     {
       "Code": "2885",
-      "ClosingPrice": 57.6
+      "ClosingPrice": 58.1
     },
     {
       "Code": "2886",
@@ -3027,43 +3035,47 @@
     },
     {
       "Code": "2887",
-      "ClosingPrice": 31.45
+      "ClosingPrice": 32.1
     },
     {
       "Code": "2887E",
-      "ClosingPrice": 46.1
+      "ClosingPrice": 46.4
     },
     {
       "Code": "2887F",
-      "ClosingPrice": 43.3
+      "ClosingPrice": 43.4
     },
     {
       "Code": "2887G",
-      "ClosingPrice": 43.5
+      "ClosingPrice": 43.55
     },
     {
       "Code": "2887H",
-      "ClosingPrice": 41.45
+      "ClosingPrice": 41.75
     },
     {
       "Code": "2887I",
-      "ClosingPrice": 9.65
+      "ClosingPrice": 9.67
     },
     {
       "Code": "2887Z1",
-      "ClosingPrice": 19.45
+      "ClosingPrice": 19.15
     },
     {
       "Code": "2889",
-      "ClosingPrice": 13.6
+      "ClosingPrice": 13.75
     },
     {
       "Code": "2890",
-      "ClosingPrice": 31.95
+      "ClosingPrice": 32.65
     },
     {
       "Code": "2891",
-      "ClosingPrice": 55.2
+      "ClosingPrice": 56.4
+    },
+    {
+      "Code": "2891B",
+      "ClosingPrice": 61.9
     },
     {
       "Code": "2891C",
@@ -3071,27 +3083,27 @@
     },
     {
       "Code": "2892",
-      "ClosingPrice": 32.65
+      "ClosingPrice": 32.55
     },
     {
       "Code": "2897",
-      "ClosingPrice": 9.44
+      "ClosingPrice": 9.47
     },
     {
       "Code": "2897B",
-      "ClosingPrice": 11.5
+      "ClosingPrice": 11.55
     },
     {
       "Code": "2901",
-      "ClosingPrice": 23.1
+      "ClosingPrice": 22.75
     },
     {
       "Code": "2903",
-      "ClosingPrice": 18.95
+      "ClosingPrice": 19.15
     },
     {
       "Code": "2904",
-      "ClosingPrice": 10.95
+      "ClosingPrice": 11.1
     },
     {
       "Code": "2905",
@@ -3099,39 +3111,39 @@
     },
     {
       "Code": "2906",
-      "ClosingPrice": 12.7
+      "ClosingPrice": 12.75
     },
     {
       "Code": "2908",
-      "ClosingPrice": 21.85
+      "ClosingPrice": 21.75
     },
     {
       "Code": "2910",
-      "ClosingPrice": 22.4
+      "ClosingPrice": 22.8
     },
     {
       "Code": "2911",
-      "ClosingPrice": 4.63
+      "ClosingPrice": 4.69
     },
     {
       "Code": "2912",
-      "ClosingPrice": 200
+      "ClosingPrice": 201.5
     },
     {
       "Code": "2913",
-      "ClosingPrice": 8.93
+      "ClosingPrice": 8.94
     },
     {
       "Code": "2915",
-      "ClosingPrice": 48.75
+      "ClosingPrice": 49.1
     },
     {
       "Code": "2923",
-      "ClosingPrice": 28.95
+      "ClosingPrice": 28.4
     },
     {
       "Code": "2929",
-      "ClosingPrice": 5.63
+      "ClosingPrice": 5.67
     },
     {
       "Code": "2939",
@@ -3143,147 +3155,147 @@
     },
     {
       "Code": "3002",
-      "ClosingPrice": 14.55
+      "ClosingPrice": 14.5
     },
     {
       "Code": "3003",
-      "ClosingPrice": 45.9
+      "ClosingPrice": 45.5
     },
     {
       "Code": "3004",
-      "ClosingPrice": 113
+      "ClosingPrice": 110.5
     },
     {
       "Code": "3005",
-      "ClosingPrice": 123
+      "ClosingPrice": 122.5
     },
     {
       "Code": "3006",
-      "ClosingPrice": 187
-    },
-    {
-      "Code": "3008",
-      "ClosingPrice": 3845
-    },
-    {
-      "Code": "3010",
-      "ClosingPrice": 109.5
-    },
-    {
-      "Code": "3011",
-      "ClosingPrice": 7.58
-    },
-    {
-      "Code": "3013",
-      "ClosingPrice": 62.1
-    },
-    {
-      "Code": "3014",
-      "ClosingPrice": 123
-    },
-    {
-      "Code": "3015",
-      "ClosingPrice": 40.35
-    },
-    {
-      "Code": "3016",
-      "ClosingPrice": 72.8
-    },
-    {
-      "Code": "3017",
-      "ClosingPrice": 2115
-    },
-    {
-      "Code": "3018",
-      "ClosingPrice": 7.9
-    },
-    {
-      "Code": "3019",
-      "ClosingPrice": 123
-    },
-    {
-      "Code": "3021",
-      "ClosingPrice": 17.05
-    },
-    {
-      "Code": "3022",
-      "ClosingPrice": 91.9
-    },
-    {
-      "Code": "3023",
-      "ClosingPrice": 315
-    },
-    {
-      "Code": "3024",
-      "ClosingPrice": 10.25
-    },
-    {
-      "Code": "3025",
-      "ClosingPrice": 54.6
-    },
-    {
-      "Code": "3026",
-      "ClosingPrice": 301.5
-    },
-    {
-      "Code": "3027",
-      "ClosingPrice": 13.3
-    },
-    {
-      "Code": "3028",
-      "ClosingPrice": 51.5
-    },
-    {
-      "Code": "3029",
-      "ClosingPrice": 164.5
-    },
-    {
-      "Code": "3030",
-      "ClosingPrice": 204.5
-    },
-    {
-      "Code": "3031",
-      "ClosingPrice": 20.7
-    },
-    {
-      "Code": "3032",
-      "ClosingPrice": 57.5
-    },
-    {
-      "Code": "3033",
-      "ClosingPrice": 34.55
-    },
-    {
-      "Code": "3034",
-      "ClosingPrice": 438.5
-    },
-    {
-      "Code": "3035",
       "ClosingPrice": 186
     },
     {
+      "Code": "3008",
+      "ClosingPrice": 3870
+    },
+    {
+      "Code": "3010",
+      "ClosingPrice": 113
+    },
+    {
+      "Code": "3011",
+      "ClosingPrice": 7.18
+    },
+    {
+      "Code": "3013",
+      "ClosingPrice": 64
+    },
+    {
+      "Code": "3014",
+      "ClosingPrice": 123.5
+    },
+    {
+      "Code": "3015",
+      "ClosingPrice": 40.5
+    },
+    {
+      "Code": "3016",
+      "ClosingPrice": 72.6
+    },
+    {
+      "Code": "3017",
+      "ClosingPrice": 2325
+    },
+    {
+      "Code": "3018",
+      "ClosingPrice": 7.69
+    },
+    {
+      "Code": "3019",
+      "ClosingPrice": 124
+    },
+    {
+      "Code": "3021",
+      "ClosingPrice": 17
+    },
+    {
+      "Code": "3022",
+      "ClosingPrice": 94.2
+    },
+    {
+      "Code": "3023",
+      "ClosingPrice": 309.5
+    },
+    {
+      "Code": "3024",
+      "ClosingPrice": 10.05
+    },
+    {
+      "Code": "3025",
+      "ClosingPrice": 54.5
+    },
+    {
+      "Code": "3026",
+      "ClosingPrice": 313
+    },
+    {
+      "Code": "3027",
+      "ClosingPrice": 13.1
+    },
+    {
+      "Code": "3028",
+      "ClosingPrice": 52.7
+    },
+    {
+      "Code": "3029",
+      "ClosingPrice": 165.5
+    },
+    {
+      "Code": "3030",
+      "ClosingPrice": 214
+    },
+    {
+      "Code": "3031",
+      "ClosingPrice": 20.75
+    },
+    {
+      "Code": "3032",
+      "ClosingPrice": 57.7
+    },
+    {
+      "Code": "3033",
+      "ClosingPrice": 35.1
+    },
+    {
+      "Code": "3034",
+      "ClosingPrice": 437
+    },
+    {
+      "Code": "3035",
+      "ClosingPrice": 185.5
+    },
+    {
       "Code": "3036",
-      "ClosingPrice": 198
+      "ClosingPrice": 214.5
     },
     {
       "Code": "3037",
-      "ClosingPrice": 532
+      "ClosingPrice": 561
     },
     {
       "Code": "3038",
-      "ClosingPrice": 17.85
+      "ClosingPrice": 18
     },
     {
       "Code": "3040",
-      "ClosingPrice": 14.7
+      "ClosingPrice": 15.5
     },
     {
       "Code": "3041",
-      "ClosingPrice": 17.6
+      "ClosingPrice": 17.25
     },
     {
       "Code": "3042",
-      "ClosingPrice": 118
+      "ClosingPrice": 121
     },
     {
       "Code": "3043",
@@ -3291,7 +3303,7 @@
     },
     {
       "Code": "3044",
-      "ClosingPrice": 476.5
+      "ClosingPrice": 482
     },
     {
       "Code": "3045",
@@ -3303,143 +3315,143 @@
     },
     {
       "Code": "3047",
-      "ClosingPrice": 13.6
-    },
-    {
-      "Code": "3048",
-      "ClosingPrice": 41.85
-    },
-    {
-      "Code": "3049",
-      "ClosingPrice": 9.84
-    },
-    {
-      "Code": "3050",
-      "ClosingPrice": 9.97
-    },
-    {
-      "Code": "3051",
-      "ClosingPrice": 28
-    },
-    {
-      "Code": "3052",
-      "ClosingPrice": 9.94
-    },
-    {
-      "Code": "3054",
-      "ClosingPrice": 60.2
-    },
-    {
-      "Code": "3055",
-      "ClosingPrice": 101
-    },
-    {
-      "Code": "3056",
       "ClosingPrice": 13.3
     },
     {
+      "Code": "3048",
+      "ClosingPrice": 42.45
+    },
+    {
+      "Code": "3049",
+      "ClosingPrice": 9.85
+    },
+    {
+      "Code": "3050",
+      "ClosingPrice": 10
+    },
+    {
+      "Code": "3051",
+      "ClosingPrice": 27.15
+    },
+    {
+      "Code": "3052",
+      "ClosingPrice": 9.98
+    },
+    {
+      "Code": "3054",
+      "ClosingPrice": 59.5
+    },
+    {
+      "Code": "3055",
+      "ClosingPrice": 98.3
+    },
+    {
+      "Code": "3056",
+      "ClosingPrice": 13.35
+    },
+    {
       "Code": "3057",
-      "ClosingPrice": 9.94
+      "ClosingPrice": 9.9
     },
     {
       "Code": "3058",
-      "ClosingPrice": 5.97
+      "ClosingPrice": 5.92
     },
     {
       "Code": "3059",
-      "ClosingPrice": 37.35
+      "ClosingPrice": 37.6
     },
     {
       "Code": "3060",
-      "ClosingPrice": 21.85
+      "ClosingPrice": 22
     },
     {
       "Code": "3062",
-      "ClosingPrice": 18.45
+      "ClosingPrice": 18.25
     },
     {
       "Code": "3090",
-      "ClosingPrice": 113
+      "ClosingPrice": 118
     },
     {
       "Code": "3092",
-      "ClosingPrice": 14.65
+      "ClosingPrice": 14.2
     },
     {
       "Code": "3094",
-      "ClosingPrice": 31.8
+      "ClosingPrice": 31.55
     },
     {
       "Code": "3130",
-      "ClosingPrice": 218.5
+      "ClosingPrice": 219.5
     },
     {
       "Code": "3135",
-      "ClosingPrice": 103.5
+      "ClosingPrice": 103
     },
     {
       "Code": "3138",
-      "ClosingPrice": 75.5
+      "ClosingPrice": 75
     },
     {
       "Code": "3149",
-      "ClosingPrice": 58.1
+      "ClosingPrice": 58.2
     },
     {
       "Code": "3150",
-      "ClosingPrice": 10.35
+      "ClosingPrice": 10.05
     },
     {
       "Code": "3164",
-      "ClosingPrice": 16.5
+      "ClosingPrice": 16.25
     },
     {
       "Code": "3167",
-      "ClosingPrice": 474.5
+      "ClosingPrice": 483
     },
     {
       "Code": "3168",
-      "ClosingPrice": 41.5
+      "ClosingPrice": 41.4
     },
     {
       "Code": "3189",
-      "ClosingPrice": 354.5
+      "ClosingPrice": 357.5
     },
     {
       "Code": "3209",
-      "ClosingPrice": 44.15
+      "ClosingPrice": 44.95
     },
     {
       "Code": "3229",
-      "ClosingPrice": 30
+      "ClosingPrice": 30.95
     },
     {
       "Code": "3231",
-      "ClosingPrice": 143.5
+      "ClosingPrice": 147
     },
     {
       "Code": "3257",
-      "ClosingPrice": 34.35
+      "ClosingPrice": 34.45
     },
     {
       "Code": "3266",
-      "ClosingPrice": 13.05
+      "ClosingPrice": 12.95
     },
     {
       "Code": "3296",
-      "ClosingPrice": 14.95
+      "ClosingPrice": 15.05
     },
     {
       "Code": "3305",
-      "ClosingPrice": 105.5
+      "ClosingPrice": 107.5
     },
     {
       "Code": "3308",
-      "ClosingPrice": 16.85
+      "ClosingPrice": 16.75
     },
     {
       "Code": "3311",
-      "ClosingPrice": 35.55
+      "ClosingPrice": 34.75
     },
     {
       "Code": "3312",
@@ -3447,59 +3459,59 @@
     },
     {
       "Code": "3321",
-      "ClosingPrice": 13.8
+      "ClosingPrice": 13.7
     },
     {
       "Code": "3338",
-      "ClosingPrice": 37.4
+      "ClosingPrice": 38.25
     },
     {
       "Code": "3346",
-      "ClosingPrice": 15.3
+      "ClosingPrice": 15.95
     },
     {
       "Code": "3356",
-      "ClosingPrice": 60.2
+      "ClosingPrice": 60.4
     },
     {
       "Code": "3376",
-      "ClosingPrice": 80
+      "ClosingPrice": 81.3
     },
     {
       "Code": "3380",
-      "ClosingPrice": 30.2
+      "ClosingPrice": 31
     },
     {
       "Code": "3406",
-      "ClosingPrice": 655
+      "ClosingPrice": 650
     },
     {
       "Code": "3413",
-      "ClosingPrice": 242
+      "ClosingPrice": 241
     },
     {
       "Code": "3416",
-      "ClosingPrice": 146
+      "ClosingPrice": 147.5
     },
     {
       "Code": "3419",
-      "ClosingPrice": 9.6
+      "ClosingPrice": 9.48
     },
     {
       "Code": "3432",
-      "ClosingPrice": 12.25
+      "ClosingPrice": 11.85
     },
     {
       "Code": "3437",
-      "ClosingPrice": 13.65
+      "ClosingPrice": 13.8
     },
     {
       "Code": "3443",
-      "ClosingPrice": 6030
+      "ClosingPrice": 6445
     },
     {
       "Code": "3447",
-      "ClosingPrice": 23.1
+      "ClosingPrice": 24.5
     },
     {
       "Code": "3450",
@@ -3507,67 +3519,63 @@
     },
     {
       "Code": "3481",
-      "ClosingPrice": 30.7
+      "ClosingPrice": 30.4
     },
     {
       "Code": "3494",
-      "ClosingPrice": 7.28
+      "ClosingPrice": 7.34
     },
     {
       "Code": "3501",
-      "ClosingPrice": 35.05
+      "ClosingPrice": 35.2
     },
     {
       "Code": "3504",
-      "ClosingPrice": 42.35
+      "ClosingPrice": 42.7
     },
     {
       "Code": "3515",
-      "ClosingPrice": 180
-    },
-    {
-      "Code": "3518",
-      "ClosingPrice": 27.3
-    },
-    {
-      "Code": "3528",
-      "ClosingPrice": 61.5
-    },
-    {
-      "Code": "3530",
-      "ClosingPrice": 41.5
-    },
-    {
-      "Code": "3532",
       "ClosingPrice": 181
     },
     {
+      "Code": "3518",
+      "ClosingPrice": 27.4
+    },
+    {
+      "Code": "3528",
+      "ClosingPrice": 62.6
+    },
+    {
+      "Code": "3530",
+      "ClosingPrice": 40.9
+    },
+    {
+      "Code": "3532",
+      "ClosingPrice": 186
+    },
+    {
       "Code": "3533",
-      "ClosingPrice": 1775
+      "ClosingPrice": 1770
     },
     {
       "Code": "3535",
-      "ClosingPrice": 44.5
+      "ClosingPrice": 44.7
     },
     {
       "Code": "3543",
-      "ClosingPrice": 35.95
+      "ClosingPrice": 36.1
     },
     {
       "Code": "3545",
-      "ClosingPrice": 38.35
+      "ClosingPrice": 38.05
     },
     {
       "Code": "3550",
-      "ClosingPrice": 15.1
-    },
-    {
-      "Code": "3557",
-      "ClosingPrice": 19.95
+      "ClosingPrice": 15.05
     },
     {
       "Code": "3563",
-      "ClosingPrice": 556
+      "ClosingPrice": 566
     },
     {
       "Code": "3576",
@@ -3575,23 +3583,23 @@
     },
     {
       "Code": "3583",
-      "ClosingPrice": 338
+      "ClosingPrice": 343
     },
     {
       "Code": "3588",
-      "ClosingPrice": 43
+      "ClosingPrice": 42.7
     },
     {
       "Code": "3591",
-      "ClosingPrice": 19.1
+      "ClosingPrice": 19.15
     },
     {
       "Code": "3592",
-      "ClosingPrice": 196
+      "ClosingPrice": 198.5
     },
     {
       "Code": "3593",
-      "ClosingPrice": 7.85
+      "ClosingPrice": 8.05
     },
     {
       "Code": "3596",
@@ -3599,67 +3607,67 @@
     },
     {
       "Code": "3605",
-      "ClosingPrice": 99.9
+      "ClosingPrice": 97.3
     },
     {
       "Code": "3607",
-      "ClosingPrice": 11.25
+      "ClosingPrice": 11.3
     },
     {
       "Code": "3617",
-      "ClosingPrice": 212.5
+      "ClosingPrice": 210.5
     },
     {
       "Code": "3622",
-      "ClosingPrice": 42
+      "ClosingPrice": 42.6
     },
     {
       "Code": "3645",
-      "ClosingPrice": 47.8
+      "ClosingPrice": 49.5
     },
     {
       "Code": "3652",
-      "ClosingPrice": 30.05
+      "ClosingPrice": 30.1
     },
     {
       "Code": "3653",
-      "ClosingPrice": 4480
+      "ClosingPrice": 4925
     },
     {
       "Code": "3661",
-      "ClosingPrice": 4200
+      "ClosingPrice": 4125
     },
     {
       "Code": "3665",
-      "ClosingPrice": 1145
+      "ClosingPrice": 1150
     },
     {
       "Code": "3669",
-      "ClosingPrice": 26.7
+      "ClosingPrice": 27.1
     },
     {
       "Code": "3673",
-      "ClosingPrice": 53.9
+      "ClosingPrice": 54.8
     },
     {
       "Code": "3679",
-      "ClosingPrice": 103.5
+      "ClosingPrice": 103
     },
     {
       "Code": "3686",
-      "ClosingPrice": 10.8
+      "ClosingPrice": 11
     },
     {
       "Code": "3694",
-      "ClosingPrice": 44.55
+      "ClosingPrice": 42
     },
     {
       "Code": "3701",
-      "ClosingPrice": 48
+      "ClosingPrice": 47.1
     },
     {
       "Code": "3702",
-      "ClosingPrice": 87.5
+      "ClosingPrice": 94.7
     },
     {
       "Code": "3703",
@@ -3667,7 +3675,7 @@
     },
     {
       "Code": "3704",
-      "ClosingPrice": 55.9
+      "ClosingPrice": 54.7
     },
     {
       "Code": "3705",
@@ -3675,27 +3683,27 @@
     },
     {
       "Code": "3706",
-      "ClosingPrice": 73
+      "ClosingPrice": 75.1
     },
     {
       "Code": "3708",
-      "ClosingPrice": 92.3
+      "ClosingPrice": 93.9
     },
     {
       "Code": "3711",
-      "ClosingPrice": 496.5
+      "ClosingPrice": 508
     },
     {
       "Code": "3712",
-      "ClosingPrice": 16.35
+      "ClosingPrice": 16.25
     },
     {
       "Code": "3714",
-      "ClosingPrice": 71.3
+      "ClosingPrice": 69.8
     },
     {
       "Code": "3715",
-      "ClosingPrice": 151.5
+      "ClosingPrice": 159.5
     },
     {
       "Code": "3716",
@@ -3703,47 +3711,47 @@
     },
     {
       "Code": "3717",
-      "ClosingPrice": 18.15
+      "ClosingPrice": 18.05
     },
     {
       "Code": "4104",
-      "ClosingPrice": 69.4
+      "ClosingPrice": 69.7
     },
     {
       "Code": "4106",
-      "ClosingPrice": 24.85
+      "ClosingPrice": 25.9
     },
     {
       "Code": "4108",
-      "ClosingPrice": 11.05
+      "ClosingPrice": 11.3
     },
     {
       "Code": "4119",
-      "ClosingPrice": 42.9
+      "ClosingPrice": 45.1
     },
     {
       "Code": "4133",
-      "ClosingPrice": 18.65
+      "ClosingPrice": 19.9
     },
     {
       "Code": "4137",
-      "ClosingPrice": 73.1
+      "ClosingPrice": 73.5
     },
     {
       "Code": "4142",
-      "ClosingPrice": 15.2
+      "ClosingPrice": 15.6
     },
     {
       "Code": "4148",
-      "ClosingPrice": 32.9
+      "ClosingPrice": 33.2
     },
     {
       "Code": "4155",
-      "ClosingPrice": 19.25
+      "ClosingPrice": 19.7
     },
     {
       "Code": "4164",
-      "ClosingPrice": 24.45
+      "ClosingPrice": 25.4
     },
     {
       "Code": "4169",
@@ -3751,15 +3759,15 @@
     },
     {
       "Code": "4178",
-      "ClosingPrice": 15.35
+      "ClosingPrice": 16.6
     },
     {
       "Code": "4190",
-      "ClosingPrice": 21.45
+      "ClosingPrice": 21.95
     },
     {
       "Code": "4195",
-      "ClosingPrice": 11.5
+      "ClosingPrice": 12.65
     },
     {
       "Code": "4306",
@@ -3775,11 +3783,11 @@
     },
     {
       "Code": "4438",
-      "ClosingPrice": 48.2
+      "ClosingPrice": 47.65
     },
     {
       "Code": "4439",
-      "ClosingPrice": 98
+      "ClosingPrice": 99
     },
     {
       "Code": "4440",
@@ -3787,11 +3795,11 @@
     },
     {
       "Code": "4441",
-      "ClosingPrice": 181.5
+      "ClosingPrice": 183.5
     },
     {
       "Code": "4526",
-      "ClosingPrice": 32.2
+      "ClosingPrice": 32.85
     },
     {
       "Code": "4532",
@@ -3799,79 +3807,79 @@
     },
     {
       "Code": "4536",
-      "ClosingPrice": 143.5
+      "ClosingPrice": 142.5
     },
     {
       "Code": "4540",
-      "ClosingPrice": 66
+      "ClosingPrice": 68.1
     },
     {
       "Code": "4545",
-      "ClosingPrice": 30.2
+      "ClosingPrice": 30.15
     },
     {
       "Code": "4551",
-      "ClosingPrice": 123.5
+      "ClosingPrice": 124
     },
     {
       "Code": "4552",
-      "ClosingPrice": 10.85
+      "ClosingPrice": 11.1
     },
     {
       "Code": "4555",
-      "ClosingPrice": 36.25
+      "ClosingPrice": 38.2
     },
     {
       "Code": "4557",
-      "ClosingPrice": 49.1
+      "ClosingPrice": 49.25
     },
     {
       "Code": "4560",
-      "ClosingPrice": 29.15
+      "ClosingPrice": 29.35
     },
     {
       "Code": "4562",
-      "ClosingPrice": 26.05
+      "ClosingPrice": 27.15
     },
     {
       "Code": "4564",
-      "ClosingPrice": 9.87
+      "ClosingPrice": 9.58
     },
     {
       "Code": "4566",
-      "ClosingPrice": 72.1
+      "ClosingPrice": 73.6
     },
     {
       "Code": "4569",
-      "ClosingPrice": 123
+      "ClosingPrice": 130
     },
     {
       "Code": "4571",
-      "ClosingPrice": 197
+      "ClosingPrice": 196
     },
     {
       "Code": "4572",
-      "ClosingPrice": 114.5
+      "ClosingPrice": 112
     },
     {
       "Code": "4576",
-      "ClosingPrice": 286
+      "ClosingPrice": 290.5
     },
     {
       "Code": "4581",
-      "ClosingPrice": 46.5
+      "ClosingPrice": 46.7
     },
     {
       "Code": "4582",
-      "ClosingPrice": 15.5
+      "ClosingPrice": 15.55
     },
     {
       "Code": "4583",
-      "ClosingPrice": 391.5
+      "ClosingPrice": 361.5
     },
     {
       "Code": "4585",
-      "ClosingPrice": 236
+      "ClosingPrice": 241.5
     },
     {
       "Code": "4588",
@@ -3879,23 +3887,23 @@
     },
     {
       "Code": "4590",
-      "ClosingPrice": 71.5
+      "ClosingPrice": 78.6
     },
     {
       "Code": "4720",
-      "ClosingPrice": 18.3
+      "ClosingPrice": 18.35
     },
     {
       "Code": "4722",
-      "ClosingPrice": 85.8
+      "ClosingPrice": 86.5
     },
     {
       "Code": "4736",
-      "ClosingPrice": 123.5
+      "ClosingPrice": 123
     },
     {
       "Code": "4737",
-      "ClosingPrice": 57.8
+      "ClosingPrice": 57.7
     },
     {
       "Code": "4739",
@@ -3903,7 +3911,7 @@
     },
     {
       "Code": "4746",
-      "ClosingPrice": 46.2
+      "ClosingPrice": 46
     },
     {
       "Code": "4755",
@@ -3911,203 +3919,203 @@
     },
     {
       "Code": "4763",
-      "ClosingPrice": 33.45
+      "ClosingPrice": 35
     },
     {
       "Code": "4764",
-      "ClosingPrice": 70.5
+      "ClosingPrice": 70.2
     },
     {
       "Code": "4766",
-      "ClosingPrice": 288.5
+      "ClosingPrice": 291
     },
     {
       "Code": "4770",
-      "ClosingPrice": 239
+      "ClosingPrice": 243
     },
     {
       "Code": "4771",
-      "ClosingPrice": 175
+      "ClosingPrice": 174.5
     },
     {
       "Code": "4807",
-      "ClosingPrice": 28.4
+      "ClosingPrice": 28.75
     },
     {
       "Code": "4904",
-      "ClosingPrice": 102
+      "ClosingPrice": 101
     },
     {
       "Code": "4906",
-      "ClosingPrice": 36.55
+      "ClosingPrice": 36.15
     },
     {
       "Code": "4912",
-      "ClosingPrice": 81.5
+      "ClosingPrice": 80.3
     },
     {
       "Code": "4915",
-      "ClosingPrice": 45.55
+      "ClosingPrice": 45.4
     },
     {
       "Code": "4916",
-      "ClosingPrice": 106.5
+      "ClosingPrice": 104.5
     },
     {
       "Code": "4919",
-      "ClosingPrice": 117.5
+      "ClosingPrice": 121.5
     },
     {
       "Code": "4927",
-      "ClosingPrice": 31.8
+      "ClosingPrice": 33.4
     },
     {
       "Code": "4930",
-      "ClosingPrice": 11.5
+      "ClosingPrice": 11.65
     },
     {
       "Code": "4934",
-      "ClosingPrice": 11.55
+      "ClosingPrice": 11.4
     },
     {
       "Code": "4935",
-      "ClosingPrice": 26.65
+      "ClosingPrice": 26.85
     },
     {
       "Code": "4938",
-      "ClosingPrice": 83.1
+      "ClosingPrice": 83.8
     },
     {
       "Code": "4942",
-      "ClosingPrice": 26.05
+      "ClosingPrice": 26.15
     },
     {
       "Code": "4943",
-      "ClosingPrice": 5.44
+      "ClosingPrice": 5.47
     },
     {
       "Code": "4949",
-      "ClosingPrice": 55.6
+      "ClosingPrice": 54.7
     },
     {
       "Code": "4952",
-      "ClosingPrice": 40.6
+      "ClosingPrice": 40.25
     },
     {
       "Code": "4956",
-      "ClosingPrice": 24.7
-    },
-    {
-      "Code": "4958",
-      "ClosingPrice": 260.5
-    },
-    {
-      "Code": "4960",
-      "ClosingPrice": 20.6
-    },
-    {
-      "Code": "4961",
-      "ClosingPrice": 189
-    },
-    {
-      "Code": "4967",
-      "ClosingPrice": 209
-    },
-    {
-      "Code": "4968",
-      "ClosingPrice": 88.4
-    },
-    {
-      "Code": "4976",
-      "ClosingPrice": 27.05
-    },
-    {
-      "Code": "4977",
-      "ClosingPrice": 128.5
-    },
-    {
-      "Code": "4989",
-      "ClosingPrice": 34.1
-    },
-    {
-      "Code": "4994",
-      "ClosingPrice": 80
-    },
-    {
-      "Code": "4999",
-      "ClosingPrice": 13.2
-    },
-    {
-      "Code": "5007",
-      "ClosingPrice": 55.8
-    },
-    {
-      "Code": "5203",
-      "ClosingPrice": 71.9
-    },
-    {
-      "Code": "5215",
-      "ClosingPrice": 29.3
-    },
-    {
-      "Code": "5222",
-      "ClosingPrice": 75.7
-    },
-    {
-      "Code": "5225",
-      "ClosingPrice": 37.1
-    },
-    {
-      "Code": "5234",
-      "ClosingPrice": 209
-    },
-    {
-      "Code": "5236",
-      "ClosingPrice": 114
-    },
-    {
-      "Code": "5243",
-      "ClosingPrice": 72.6
-    },
-    {
-      "Code": "5244",
       "ClosingPrice": 25.2
     },
     {
+      "Code": "4958",
+      "ClosingPrice": 262.5
+    },
+    {
+      "Code": "4960",
+      "ClosingPrice": 21.45
+    },
+    {
+      "Code": "4961",
+      "ClosingPrice": 182.5
+    },
+    {
+      "Code": "4967",
+      "ClosingPrice": 210.5
+    },
+    {
+      "Code": "4968",
+      "ClosingPrice": 82.7
+    },
+    {
+      "Code": "4976",
+      "ClosingPrice": 27.6
+    },
+    {
+      "Code": "4977",
+      "ClosingPrice": 127.5
+    },
+    {
+      "Code": "4989",
+      "ClosingPrice": 34.2
+    },
+    {
+      "Code": "4994",
+      "ClosingPrice": 81.9
+    },
+    {
+      "Code": "4999",
+      "ClosingPrice": 13.1
+    },
+    {
+      "Code": "5007",
+      "ClosingPrice": 56.1
+    },
+    {
+      "Code": "5203",
+      "ClosingPrice": 64.8
+    },
+    {
+      "Code": "5215",
+      "ClosingPrice": 29.1
+    },
+    {
+      "Code": "5222",
+      "ClosingPrice": 76.2
+    },
+    {
+      "Code": "5225",
+      "ClosingPrice": 38.2
+    },
+    {
+      "Code": "5234",
+      "ClosingPrice": 213
+    },
+    {
+      "Code": "5236",
+      "ClosingPrice": 114.5
+    },
+    {
+      "Code": "5243",
+      "ClosingPrice": 74.3
+    },
+    {
+      "Code": "5244",
+      "ClosingPrice": 25.35
+    },
+    {
       "Code": "5258",
-      "ClosingPrice": 54.2
+      "ClosingPrice": 53.2
     },
     {
       "Code": "5269",
-      "ClosingPrice": 1370
+      "ClosingPrice": 1345
     },
     {
       "Code": "5283",
-      "ClosingPrice": 51.7
+      "ClosingPrice": 52.1
     },
     {
       "Code": "5284",
-      "ClosingPrice": 147.5
+      "ClosingPrice": 150.5
     },
     {
       "Code": "5285",
-      "ClosingPrice": 61.6
+      "ClosingPrice": 61.4
     },
     {
       "Code": "5288",
-      "ClosingPrice": 184
+      "ClosingPrice": 184.5
     },
     {
       "Code": "5292",
-      "ClosingPrice": 201.5
+      "ClosingPrice": 203
     },
     {
       "Code": "5306",
-      "ClosingPrice": 84.2
+      "ClosingPrice": 84
     },
     {
       "Code": "5388",
-      "ClosingPrice": 102
+      "ClosingPrice": 109.5
     },
     {
       "Code": "5434",
@@ -4115,75 +4123,79 @@
     },
     {
       "Code": "5469",
-      "ClosingPrice": 69.2
+      "ClosingPrice": 69
     },
     {
       "Code": "5471",
-      "ClosingPrice": 39.9
+      "ClosingPrice": 39.3
     },
     {
       "Code": "5484",
-      "ClosingPrice": 25.25
+      "ClosingPrice": 27.75
     },
     {
       "Code": "5515",
-      "ClosingPrice": 42.05
+      "ClosingPrice": 42.35
     },
     {
       "Code": "5519",
-      "ClosingPrice": 18.6
+      "ClosingPrice": 18.85
     },
     {
       "Code": "5521",
-      "ClosingPrice": 11.15
+      "ClosingPrice": 11.3
     },
     {
       "Code": "5522",
-      "ClosingPrice": 65.7
+      "ClosingPrice": 65.5
     },
     {
       "Code": "5525",
-      "ClosingPrice": 20.2
+      "ClosingPrice": 20.45
     },
     {
       "Code": "5531",
-      "ClosingPrice": 6.06
+      "ClosingPrice": 5.96
+    },
+    {
+      "Code": "5533",
+      "ClosingPrice": 13.4
     },
     {
       "Code": "5534",
-      "ClosingPrice": 63.1
+      "ClosingPrice": 64
     },
     {
       "Code": "5538",
-      "ClosingPrice": 35.95
+      "ClosingPrice": 36.05
     },
     {
       "Code": "5546",
-      "ClosingPrice": 12.15
+      "ClosingPrice": 12.2
     },
     {
       "Code": "5607",
-      "ClosingPrice": 48.25
+      "ClosingPrice": 49
     },
     {
       "Code": "5608",
-      "ClosingPrice": 14.85
+      "ClosingPrice": 14.65
     },
     {
       "Code": "5706",
-      "ClosingPrice": 39.45
+      "ClosingPrice": 39.9
     },
     {
       "Code": "5871",
-      "ClosingPrice": 93.4
+      "ClosingPrice": 94.1
     },
     {
       "Code": "5871A",
-      "ClosingPrice": 98.4
+      "ClosingPrice": 98.5
     },
     {
       "Code": "5876",
-      "ClosingPrice": 49.95
+      "ClosingPrice": 49.55
     },
     {
       "Code": "5880",
@@ -4195,83 +4207,83 @@
     },
     {
       "Code": "5907",
-      "ClosingPrice": 3.51
+      "ClosingPrice": 3.43
     },
     {
       "Code": "6005",
-      "ClosingPrice": 23.55
+      "ClosingPrice": 23.8
     },
     {
       "Code": "6024",
-      "ClosingPrice": 56
+      "ClosingPrice": 56.2
     },
     {
       "Code": "6108",
-      "ClosingPrice": 44.5
+      "ClosingPrice": 48.95
     },
     {
       "Code": "6112",
-      "ClosingPrice": 48.05
+      "ClosingPrice": 46.15
     },
     {
       "Code": "6115",
-      "ClosingPrice": 41.15
+      "ClosingPrice": 41.2
     },
     {
       "Code": "6116",
-      "ClosingPrice": 10.8
+      "ClosingPrice": 10.75
     },
     {
       "Code": "6117",
-      "ClosingPrice": 55
+      "ClosingPrice": 57
     },
     {
       "Code": "6120",
-      "ClosingPrice": 9.55
+      "ClosingPrice": 9.5
     },
     {
       "Code": "6128",
-      "ClosingPrice": 15.1
+      "ClosingPrice": 15.2
     },
     {
       "Code": "6133",
-      "ClosingPrice": 17.05
+      "ClosingPrice": 16.95
     },
     {
       "Code": "6136",
-      "ClosingPrice": 24.5
+      "ClosingPrice": 24.75
     },
     {
       "Code": "6139",
-      "ClosingPrice": 578
+      "ClosingPrice": 592
     },
     {
       "Code": "6141",
-      "ClosingPrice": 28.2
+      "ClosingPrice": 28.6
     },
     {
       "Code": "6142",
-      "ClosingPrice": 8.12
+      "ClosingPrice": 8.93
     },
     {
       "Code": "6152",
-      "ClosingPrice": 17.3
+      "ClosingPrice": 16.8
     },
     {
       "Code": "6153",
-      "ClosingPrice": 12.4
+      "ClosingPrice": 12.25
     },
     {
       "Code": "6155",
-      "ClosingPrice": 37.8
+      "ClosingPrice": 37.6
     },
     {
       "Code": "6164",
-      "ClosingPrice": 9.88
+      "ClosingPrice": 9.86
     },
     {
       "Code": "6165",
-      "ClosingPrice": 34.5
+      "ClosingPrice": 35
     },
     {
       "Code": "6166",
@@ -4279,19 +4291,19 @@
     },
     {
       "Code": "6168",
-      "ClosingPrice": 21.9
+      "ClosingPrice": 22
     },
     {
       "Code": "6176",
-      "ClosingPrice": 76.5
+      "ClosingPrice": 77.2
     },
     {
       "Code": "6177",
-      "ClosingPrice": 41.25
+      "ClosingPrice": 41.05
     },
     {
       "Code": "6183",
-      "ClosingPrice": 128
+      "ClosingPrice": 119
     },
     {
       "Code": "6184",
@@ -4299,7 +4311,7 @@
     },
     {
       "Code": "6189",
-      "ClosingPrice": 39.1
+      "ClosingPrice": 39.2
     },
     {
       "Code": "6191",
@@ -4307,59 +4319,59 @@
     },
     {
       "Code": "6192",
-      "ClosingPrice": 96.9
+      "ClosingPrice": 97.5
     },
     {
       "Code": "6196",
-      "ClosingPrice": 285.5
+      "ClosingPrice": 294.5
     },
     {
       "Code": "6197",
-      "ClosingPrice": 191
+      "ClosingPrice": 193.5
     },
     {
       "Code": "6201",
-      "ClosingPrice": 47.4
+      "ClosingPrice": 47.5
     },
     {
       "Code": "6202",
-      "ClosingPrice": 42.15
+      "ClosingPrice": 41.85
     },
     {
       "Code": "6205",
-      "ClosingPrice": 56.9
+      "ClosingPrice": 59.9
     },
     {
       "Code": "6206",
-      "ClosingPrice": 124.5
+      "ClosingPrice": 123
     },
     {
       "Code": "6209",
-      "ClosingPrice": 45.1
+      "ClosingPrice": 47.35
     },
     {
       "Code": "6213",
-      "ClosingPrice": 392
+      "ClosingPrice": 407.5
     },
     {
       "Code": "6214",
-      "ClosingPrice": 235
+      "ClosingPrice": 235.5
     },
     {
       "Code": "6215",
-      "ClosingPrice": 82.3
+      "ClosingPrice": 86
     },
     {
       "Code": "6216",
-      "ClosingPrice": 19.3
+      "ClosingPrice": 18.95
     },
     {
       "Code": "6224",
-      "ClosingPrice": 51.8
+      "ClosingPrice": 51.2
     },
     {
       "Code": "6225",
-      "ClosingPrice": 97.9
+      "ClosingPrice": 98.4
     },
     {
       "Code": "6226",
@@ -4367,59 +4379,59 @@
     },
     {
       "Code": "6230",
-      "ClosingPrice": 76.5
+      "ClosingPrice": 75.6
     },
     {
       "Code": "6235",
-      "ClosingPrice": 27.85
+      "ClosingPrice": 27.9
     },
     {
       "Code": "6239",
-      "ClosingPrice": 186.5
+      "ClosingPrice": 189
     },
     {
       "Code": "6243",
-      "ClosingPrice": 29.5
+      "ClosingPrice": 29.3
     },
     {
       "Code": "6257",
-      "ClosingPrice": 130
+      "ClosingPrice": 130.5
     },
     {
       "Code": "6269",
-      "ClosingPrice": 51.4
+      "ClosingPrice": 52
     },
     {
       "Code": "6271",
-      "ClosingPrice": 204.5
+      "ClosingPrice": 202
     },
     {
       "Code": "6272",
-      "ClosingPrice": 22.75
+      "ClosingPrice": 23.05
     },
     {
       "Code": "6277",
-      "ClosingPrice": 85
+      "ClosingPrice": 81.2
     },
     {
       "Code": "6278",
-      "ClosingPrice": 161
+      "ClosingPrice": 159.5
     },
     {
       "Code": "6281",
-      "ClosingPrice": 48.9
+      "ClosingPrice": 48.8
     },
     {
       "Code": "6282",
-      "ClosingPrice": 32.75
+      "ClosingPrice": 33.45
     },
     {
       "Code": "6283",
-      "ClosingPrice": 13.55
+      "ClosingPrice": 13.25
     },
     {
       "Code": "6285",
-      "ClosingPrice": 282
+      "ClosingPrice": 278.5
     },
     {
       "Code": "6405",
@@ -4427,107 +4439,107 @@
     },
     {
       "Code": "6409",
-      "ClosingPrice": 808
+      "ClosingPrice": 773
     },
     {
       "Code": "6412",
-      "ClosingPrice": 54.2
+      "ClosingPrice": 54.1
     },
     {
       "Code": "6414",
-      "ClosingPrice": 371.5
+      "ClosingPrice": 365.5
     },
     {
       "Code": "6415",
-      "ClosingPrice": 322.5
+      "ClosingPrice": 320.5
     },
     {
       "Code": "6416",
-      "ClosingPrice": 169.5
+      "ClosingPrice": 177
     },
     {
       "Code": "6426",
-      "ClosingPrice": 240.5
+      "ClosingPrice": 248.5
     },
     {
       "Code": "6431",
-      "ClosingPrice": 15.6
+      "ClosingPrice": 15.25
     },
     {
       "Code": "6438",
-      "ClosingPrice": 123
+      "ClosingPrice": 124.5
     },
     {
       "Code": "6442",
-      "ClosingPrice": 889
+      "ClosingPrice": 893
     },
     {
       "Code": "6443",
-      "ClosingPrice": 23.15
+      "ClosingPrice": 23.2
     },
     {
       "Code": "6446",
-      "ClosingPrice": 1445
+      "ClosingPrice": 1440
     },
     {
       "Code": "6449",
-      "ClosingPrice": 108.5
+      "ClosingPrice": 110
     },
     {
       "Code": "6451",
-      "ClosingPrice": 185
+      "ClosingPrice": 182
     },
     {
       "Code": "6456",
-      "ClosingPrice": 57.2
+      "ClosingPrice": 58.4
     },
     {
       "Code": "6464",
-      "ClosingPrice": 74.6
-    },
-    {
-      "Code": "6467",
-      "ClosingPrice": 225
-    },
-    {
-      "Code": "6472",
-      "ClosingPrice": 372
-    },
-    {
-      "Code": "6477",
-      "ClosingPrice": 24.6
-    },
-    {
-      "Code": "6491",
-      "ClosingPrice": 380.5
-    },
-    {
-      "Code": "6504",
-      "ClosingPrice": 38.9
-    },
-    {
-      "Code": "6505",
       "ClosingPrice": 75
     },
     {
+      "Code": "6467",
+      "ClosingPrice": 220.5
+    },
+    {
+      "Code": "6472",
+      "ClosingPrice": 380.5
+    },
+    {
+      "Code": "6477",
+      "ClosingPrice": 24.4
+    },
+    {
+      "Code": "6491",
+      "ClosingPrice": 383
+    },
+    {
+      "Code": "6504",
+      "ClosingPrice": 41
+    },
+    {
+      "Code": "6505",
+      "ClosingPrice": 76.6
+    },
+    {
       "Code": "6515",
-      "ClosingPrice": 2665
+      "ClosingPrice": 2640
     },
     {
       "Code": "6525",
-      "ClosingPrice": 94.4
+      "ClosingPrice": 94.9
     },
     {
       "Code": "6526",
-      "ClosingPrice": 904
+      "ClosingPrice": 871
     },
     {
       "Code": "6531",
-      "ClosingPrice": 422
+      "ClosingPrice": 422.5
     },
     {
       "Code": "6533",
-      "ClosingPrice": 237
+      "ClosingPrice": 242
     },
     {
       "Code": "6534",
@@ -4535,55 +4547,59 @@
     },
     {
       "Code": "6541",
-      "ClosingPrice": 27.6
+      "ClosingPrice": 30.35
     },
     {
       "Code": "6550",
-      "ClosingPrice": 20.9
+      "ClosingPrice": 19.05
     },
     {
       "Code": "6552",
-      "ClosingPrice": 15.9
+      "ClosingPrice": 16
     },
     {
       "Code": "6558",
-      "ClosingPrice": 17.3
+      "ClosingPrice": 16.8
     },
     {
       "Code": "6573",
-      "ClosingPrice": 10.25
+      "ClosingPrice": 10
     },
     {
       "Code": "6579",
-      "ClosingPrice": 165
+      "ClosingPrice": 168
     },
     {
       "Code": "6581",
-      "ClosingPrice": 109
+      "ClosingPrice": 109.5
     },
     {
       "Code": "6582",
-      "ClosingPrice": 27.45
+      "ClosingPrice": 27.95
     },
     {
       "Code": "6585",
-      "ClosingPrice": 96.5
+      "ClosingPrice": 97.1
     },
     {
       "Code": "6589",
-      "ClosingPrice": 48.9
+      "ClosingPrice": 49.15
     },
     {
       "Code": "6591",
-      "ClosingPrice": 27.8
+      "ClosingPrice": 27.65
     },
     {
       "Code": "6592",
-      "ClosingPrice": 51.8
+      "ClosingPrice": 52.3
+    },
+    {
+      "Code": "6592B",
+      "ClosingPrice": 94.7
     },
     {
       "Code": "6598",
-      "ClosingPrice": 24.4
+      "ClosingPrice": 24.65
     },
     {
       "Code": "6605",
@@ -4591,203 +4607,207 @@
     },
     {
       "Code": "6606",
-      "ClosingPrice": 21.8
+      "ClosingPrice": 21.9
     },
     {
       "Code": "6614",
-      "ClosingPrice": 85.4
+      "ClosingPrice": 81.2
     },
     {
       "Code": "6625",
-      "ClosingPrice": 67.5
+      "ClosingPrice": 68.4
     },
     {
       "Code": "6641",
-      "ClosingPrice": 15.65
+      "ClosingPrice": 15.85
     },
     {
       "Code": "6645",
-      "ClosingPrice": 11.8
+      "ClosingPrice": 11.85
     },
     {
       "Code": "6655",
-      "ClosingPrice": 134.5
+      "ClosingPrice": 139
     },
     {
       "Code": "6657",
-      "ClosingPrice": 32.6
+      "ClosingPrice": 34.45
     },
     {
       "Code": "6658",
-      "ClosingPrice": 148.5
+      "ClosingPrice": 145
     },
     {
       "Code": "6666",
-      "ClosingPrice": 39.5
+      "ClosingPrice": 39.85
     },
     {
       "Code": "6668",
-      "ClosingPrice": 33
+      "ClosingPrice": 33.6
     },
     {
       "Code": "6669",
-      "ClosingPrice": 1545
+      "ClosingPrice": 1675
     },
     {
       "Code": "6670",
-      "ClosingPrice": 294.5
+      "ClosingPrice": 290
     },
     {
       "Code": "6671",
-      "ClosingPrice": 22.6
+      "ClosingPrice": 23
     },
     {
       "Code": "6672",
-      "ClosingPrice": 302
+      "ClosingPrice": 312.5
     },
     {
       "Code": "6689",
-      "ClosingPrice": 64.2
+      "ClosingPrice": 63.5
     },
     {
       "Code": "6691",
-      "ClosingPrice": 571
+      "ClosingPrice": 575
     },
     {
       "Code": "6695",
-      "ClosingPrice": 44.25
+      "ClosingPrice": 44.15
     },
     {
       "Code": "6698",
-      "ClosingPrice": 26.5
+      "ClosingPrice": 26.65
     },
     {
       "Code": "6706",
-      "ClosingPrice": 82.5
+      "ClosingPrice": 84.4
     },
     {
       "Code": "6715",
-      "ClosingPrice": 177.5
+      "ClosingPrice": 186
     },
     {
       "Code": "6719",
-      "ClosingPrice": 177.5
+      "ClosingPrice": 174.5
+    },
+    {
+      "Code": "6722",
+      "ClosingPrice": 28.45
     },
     {
       "Code": "6742",
-      "ClosingPrice": 43.05
+      "ClosingPrice": 43.55
     },
     {
       "Code": "6743",
-      "ClosingPrice": 31.85
+      "ClosingPrice": 31.3
     },
     {
       "Code": "6753",
-      "ClosingPrice": 122
+      "ClosingPrice": 127
     },
     {
       "Code": "6754",
-      "ClosingPrice": 40.65
+      "ClosingPrice": 40.75
     },
     {
       "Code": "6756",
-      "ClosingPrice": 73.2
+      "ClosingPrice": 72.6
     },
     {
       "Code": "6757",
-      "ClosingPrice": 52.5
+      "ClosingPrice": 52.9
     },
     {
       "Code": "6768",
-      "ClosingPrice": 59.6
+      "ClosingPrice": 59.9
     },
     {
       "Code": "6770",
-      "ClosingPrice": 47.25
+      "ClosingPrice": 46.65
     },
     {
       "Code": "6771",
-      "ClosingPrice": 33.45
+      "ClosingPrice": 33.55
     },
     {
       "Code": "6776",
-      "ClosingPrice": 50.5
+      "ClosingPrice": 50.7
     },
     {
       "Code": "6781",
-      "ClosingPrice": 654
+      "ClosingPrice": 659
     },
     {
       "Code": "6782",
-      "ClosingPrice": 359
+      "ClosingPrice": 361
     },
     {
       "Code": "6789",
-      "ClosingPrice": 288
+      "ClosingPrice": 291
     },
     {
       "Code": "6790",
-      "ClosingPrice": 35.65
+      "ClosingPrice": 35.6
     },
     {
       "Code": "6792",
-      "ClosingPrice": 45.9
+      "ClosingPrice": 45.65
     },
     {
       "Code": "6794",
-      "ClosingPrice": 81.5
+      "ClosingPrice": 84.5
     },
     {
       "Code": "6796",
-      "ClosingPrice": 41
+      "ClosingPrice": 42
     },
     {
       "Code": "6799",
-      "ClosingPrice": 60.5
+      "ClosingPrice": 61
     },
     {
       "Code": "6805",
-      "ClosingPrice": 1125
+      "ClosingPrice": 1200
     },
     {
       "Code": "6807",
-      "ClosingPrice": 33.1
+      "ClosingPrice": 33.45
     },
     {
       "Code": "6830",
-      "ClosingPrice": 292
+      "ClosingPrice": 293
     },
     {
       "Code": "6831",
-      "ClosingPrice": 200
+      "ClosingPrice": 202
     },
     {
       "Code": "6834",
-      "ClosingPrice": 96.7
+      "ClosingPrice": 92.2
     },
     {
       "Code": "6835",
-      "ClosingPrice": 28.35
+      "ClosingPrice": 28.2
     },
     {
       "Code": "6838",
-      "ClosingPrice": 19.15
+      "ClosingPrice": 21.05
     },
     {
       "Code": "6854",
-      "ClosingPrice": 52
+      "ClosingPrice": 53.3
     },
     {
       "Code": "6861",
-      "ClosingPrice": 137
+      "ClosingPrice": 136.5
     },
     {
       "Code": "6862",
-      "ClosingPrice": 95.5
+      "ClosingPrice": 95.3
     },
     {
       "Code": "6863",
-      "ClosingPrice": 97.4
+      "ClosingPrice": 93.3
     },
     {
       "Code": "6869",
@@ -4795,59 +4815,59 @@
     },
     {
       "Code": "6873",
-      "ClosingPrice": 35.85
+      "ClosingPrice": 36.3
     },
     {
       "Code": "6885",
-      "ClosingPrice": 24.3
+      "ClosingPrice": 23.55
     },
     {
       "Code": "6887",
-      "ClosingPrice": 27.8
+      "ClosingPrice": 28.6
     },
     {
       "Code": "6890",
-      "ClosingPrice": 112.5
+      "ClosingPrice": 120
     },
     {
       "Code": "6901",
-      "ClosingPrice": 14.35
+      "ClosingPrice": 13.45
     },
     {
       "Code": "6902",
-      "ClosingPrice": 136
+      "ClosingPrice": 133.5
     },
     {
       "Code": "6906",
-      "ClosingPrice": 66.6
+      "ClosingPrice": 66.9
     },
     {
       "Code": "6908",
-      "ClosingPrice": 24.2
+      "ClosingPrice": 24.1
     },
     {
       "Code": "6909",
-      "ClosingPrice": 37.5
+      "ClosingPrice": 37.95
     },
     {
       "Code": "6914",
-      "ClosingPrice": 110.5
+      "ClosingPrice": 110
     },
     {
       "Code": "6916",
-      "ClosingPrice": 17
+      "ClosingPrice": 16.85
     },
     {
       "Code": "6918",
-      "ClosingPrice": 75.5
+      "ClosingPrice": 76.5
     },
     {
       "Code": "6919",
-      "ClosingPrice": 80.6
+      "ClosingPrice": 80.7
     },
     {
       "Code": "6921",
-      "ClosingPrice": 58.5
+      "ClosingPrice": 57.5
     },
     {
       "Code": "6923",
@@ -4855,47 +4875,47 @@
     },
     {
       "Code": "6924",
-      "ClosingPrice": 111
+      "ClosingPrice": 108
     },
     {
       "Code": "6928",
-      "ClosingPrice": 41.1
+      "ClosingPrice": 41
     },
     {
       "Code": "6931",
-      "ClosingPrice": 34
+      "ClosingPrice": 34.25
     },
     {
       "Code": "6933",
-      "ClosingPrice": 247
+      "ClosingPrice": 257
     },
     {
       "Code": "6934",
-      "ClosingPrice": 72
+      "ClosingPrice": 74.4
     },
     {
       "Code": "6936",
-      "ClosingPrice": 31.65
+      "ClosingPrice": 31.8
     },
     {
       "Code": "6937",
-      "ClosingPrice": 159
+      "ClosingPrice": 159.5
     },
     {
       "Code": "6944",
-      "ClosingPrice": 571
+      "ClosingPrice": 592
     },
     {
       "Code": "6947",
-      "ClosingPrice": 50.3
+      "ClosingPrice": 50.6
     },
     {
       "Code": "6949",
-      "ClosingPrice": 36.6
+      "ClosingPrice": 37.25
     },
     {
       "Code": "6951",
-      "ClosingPrice": 55.2
+      "ClosingPrice": 55.3
     },
     {
       "Code": "6952",
@@ -4907,27 +4927,27 @@
     },
     {
       "Code": "6957",
-      "ClosingPrice": 441
+      "ClosingPrice": 461
     },
     {
       "Code": "6958",
-      "ClosingPrice": 14.3
+      "ClosingPrice": 14.15
     },
     {
       "Code": "6958A",
-      "ClosingPrice": 20.3
+      "ClosingPrice": 20
     },
     {
       "Code": "6962",
-      "ClosingPrice": 27.05
+      "ClosingPrice": 26.9
     },
     {
       "Code": "6965",
-      "ClosingPrice": 56.2
+      "ClosingPrice": 59.8
     },
     {
       "Code": "6969",
-      "ClosingPrice": 19.2
+      "ClosingPrice": 19.4
     },
     {
       "Code": "6988",
@@ -4935,19 +4955,19 @@
     },
     {
       "Code": "6994",
-      "ClosingPrice": 13.65
+      "ClosingPrice": 13.7
     },
     {
       "Code": "7610",
-      "ClosingPrice": 766
+      "ClosingPrice": 774
     },
     {
       "Code": "7631",
-      "ClosingPrice": 99.4
+      "ClosingPrice": 98.2
     },
     {
       "Code": "7689",
-      "ClosingPrice": 138
+      "ClosingPrice": 137.5
     },
     {
       "Code": "7705",
@@ -4955,27 +4975,27 @@
     },
     {
       "Code": "7710",
-      "ClosingPrice": 131
+      "ClosingPrice": 139
     },
     {
       "Code": "7711",
-      "ClosingPrice": 333
+      "ClosingPrice": 341
     },
     {
       "Code": "7721",
-      "ClosingPrice": 56.5
+      "ClosingPrice": 56.6
     },
     {
       "Code": "7722",
-      "ClosingPrice": 200
+      "ClosingPrice": 202
     },
     {
       "Code": "7730",
-      "ClosingPrice": 160
+      "ClosingPrice": 155.5
     },
     {
       "Code": "7732",
-      "ClosingPrice": 30.65
+      "ClosingPrice": 32.2
     },
     {
       "Code": "7736",
@@ -4983,167 +5003,167 @@
     },
     {
       "Code": "7740",
-      "ClosingPrice": 59.8
+      "ClosingPrice": 59
     },
     {
       "Code": "7749",
-      "ClosingPrice": 253.5
+      "ClosingPrice": 250.5
     },
     {
       "Code": "7750",
-      "ClosingPrice": 1615
+      "ClosingPrice": 1590
     },
     {
       "Code": "7765",
-      "ClosingPrice": 675
+      "ClosingPrice": 688
     },
     {
       "Code": "7768",
-      "ClosingPrice": 213.5
+      "ClosingPrice": 215
     },
     {
       "Code": "7769",
-      "ClosingPrice": 2445
+      "ClosingPrice": 2450
     },
     {
       "Code": "7780",
-      "ClosingPrice": 13.4
+      "ClosingPrice": 13.55
     },
     {
       "Code": "7786",
-      "ClosingPrice": 109
+      "ClosingPrice": 104
     },
     {
       "Code": "7788",
-      "ClosingPrice": 176.5
+      "ClosingPrice": 181
     },
     {
       "Code": "7791",
-      "ClosingPrice": 45.8
+      "ClosingPrice": 45.25
     },
     {
       "Code": "7795",
-      "ClosingPrice": 207.5
+      "ClosingPrice": 208
     },
     {
       "Code": "7799",
-      "ClosingPrice": 509
+      "ClosingPrice": 499.5
     },
     {
       "Code": "7803",
-      "ClosingPrice": 12.3
+      "ClosingPrice": 11.9
     },
     {
       "Code": "7812",
-      "ClosingPrice": 40.55
+      "ClosingPrice": 40.75
     },
     {
       "Code": "7818",
-      "ClosingPrice": 52.8
+      "ClosingPrice": 53.5
     },
     {
       "Code": "7821",
-      "ClosingPrice": 32.45
+      "ClosingPrice": 33
     },
     {
       "Code": "7822",
-      "ClosingPrice": 400
+      "ClosingPrice": 420
     },
     {
       "Code": "7823",
-      "ClosingPrice": 133
+      "ClosingPrice": 146
     },
     {
       "Code": "7827",
-      "ClosingPrice": 81.6
+      "ClosingPrice": 85
     },
     {
       "Code": "7835",
-      "ClosingPrice": 8.87
+      "ClosingPrice": 9.18
     },
     {
       "Code": "7843",
-      "ClosingPrice": 43.1
+      "ClosingPrice": 43.5
     },
     {
       "Code": "7855",
-      "ClosingPrice": 38.95
+      "ClosingPrice": 39.2
     },
     {
       "Code": "7861",
-      "ClosingPrice": 416
+      "ClosingPrice": 440
     },
     {
       "Code": "7867",
-      "ClosingPrice": 49.05
+      "ClosingPrice": 50
     },
     {
       "Code": "7874",
-      "ClosingPrice": 81.8
+      "ClosingPrice": 78.6
     },
     {
       "Code": "7901",
-      "ClosingPrice": 55
+      "ClosingPrice": 55.3
     },
     {
       "Code": "8011",
-      "ClosingPrice": 14.55
+      "ClosingPrice": 14.45
     },
     {
       "Code": "8016",
-      "ClosingPrice": 259.5
+      "ClosingPrice": 256.5
     },
     {
       "Code": "8021",
-      "ClosingPrice": 192
+      "ClosingPrice": 197
     },
     {
       "Code": "8028",
-      "ClosingPrice": 127.5
+      "ClosingPrice": 128.5
     },
     {
       "Code": "8033",
-      "ClosingPrice": 136.5
+      "ClosingPrice": 134
     },
     {
       "Code": "8039",
-      "ClosingPrice": 116.5
+      "ClosingPrice": 120.5
     },
     {
       "Code": "8045",
-      "ClosingPrice": 42
+      "ClosingPrice": 41.1
     },
     {
       "Code": "8046",
-      "ClosingPrice": 445
+      "ClosingPrice": 459.5
     },
     {
       "Code": "8058",
-      "ClosingPrice": 61.6
+      "ClosingPrice": 63.3
     },
     {
       "Code": "8070",
-      "ClosingPrice": 38.5
+      "ClosingPrice": 38.55
     },
     {
       "Code": "8072",
-      "ClosingPrice": 22.6
+      "ClosingPrice": 22.85
     },
     {
       "Code": "8081",
-      "ClosingPrice": 225
+      "ClosingPrice": 222.5
     },
     {
       "Code": "8101",
-      "ClosingPrice": 10.05
+      "ClosingPrice": 9.99
     },
     {
       "Code": "8103",
-      "ClosingPrice": 69.6
+      "ClosingPrice": 69.2
     },
     {
       "Code": "8104",
-      "ClosingPrice": 21.55
+      "ClosingPrice": 21.15
     },
     {
       "Code": "8105",
@@ -5155,59 +5175,59 @@
     },
     {
       "Code": "8112",
-      "ClosingPrice": 78.1
+      "ClosingPrice": 79.2
     },
     {
       "Code": "8112A",
-      "ClosingPrice": 45.6
+      "ClosingPrice": 45.65
     },
     {
       "Code": "8114",
-      "ClosingPrice": 167.5
+      "ClosingPrice": 168
     },
     {
       "Code": "8131",
-      "ClosingPrice": 45.1
+      "ClosingPrice": 45
     },
     {
       "Code": "8150",
-      "ClosingPrice": 59
+      "ClosingPrice": 59.5
     },
     {
       "Code": "8162",
-      "ClosingPrice": 39.65
+      "ClosingPrice": 39.9
     },
     {
       "Code": "8163",
-      "ClosingPrice": 22.25
+      "ClosingPrice": 22.4
     },
     {
       "Code": "8201",
-      "ClosingPrice": 11.8
+      "ClosingPrice": 11.95
     },
     {
       "Code": "8210",
-      "ClosingPrice": 420
+      "ClosingPrice": 428
     },
     {
       "Code": "8213",
-      "ClosingPrice": 32.2
+      "ClosingPrice": 32.5
     },
     {
       "Code": "8215",
-      "ClosingPrice": 20.2
+      "ClosingPrice": 20.4
     },
     {
       "Code": "8222",
-      "ClosingPrice": 32.35
+      "ClosingPrice": 31.65
     },
     {
       "Code": "8249",
-      "ClosingPrice": 30.25
+      "ClosingPrice": 32.75
     },
     {
       "Code": "8261",
-      "ClosingPrice": 97.5
+      "ClosingPrice": 96.8
     },
     {
       "Code": "8271",
@@ -5215,15 +5235,15 @@
     },
     {
       "Code": "8341",
-      "ClosingPrice": 71.5
+      "ClosingPrice": 71.3
     },
     {
       "Code": "8367",
-      "ClosingPrice": 38.2
+      "ClosingPrice": 39
     },
     {
       "Code": "8374",
-      "ClosingPrice": 66.9
+      "ClosingPrice": 68.3
     },
     {
       "Code": "8404",
@@ -5231,15 +5251,15 @@
     },
     {
       "Code": "8411",
-      "ClosingPrice": 10.15
+      "ClosingPrice": 10.4
     },
     {
       "Code": "8422",
-      "ClosingPrice": 22.7
+      "ClosingPrice": 22.5
     },
     {
       "Code": "8429",
-      "ClosingPrice": 4.64
+      "ClosingPrice": 4.68
     },
     {
       "Code": "8438",
@@ -5247,15 +5267,11 @@
     },
     {
       "Code": "8442",
-      "ClosingPrice": 40.6
-    },
-    {
-      "Code": "8443",
-      "ClosingPrice": 9.5
+      "ClosingPrice": 40.85
     },
     {
       "Code": "8454",
-      "ClosingPrice": 222.5
+      "ClosingPrice": 218.5
     },
     {
       "Code": "8462",
@@ -5263,11 +5279,11 @@
     },
     {
       "Code": "8463",
-      "ClosingPrice": 21.25
+      "ClosingPrice": 20.9
     },
     {
       "Code": "8464",
-      "ClosingPrice": 347.5
+      "ClosingPrice": 356
     },
     {
       "Code": "8466",
@@ -5275,59 +5291,63 @@
     },
     {
       "Code": "8467",
-      "ClosingPrice": 85.5
+      "ClosingPrice": 87
     },
     {
       "Code": "8473",
-      "ClosingPrice": 35.6
+      "ClosingPrice": 36
     },
     {
       "Code": "8476",
-      "ClosingPrice": 17.7
+      "ClosingPrice": 17.25
     },
     {
       "Code": "8478",
-      "ClosingPrice": 125.5
+      "ClosingPrice": 119
     },
     {
       "Code": "8481",
-      "ClosingPrice": 40
+      "ClosingPrice": 40.5
     },
     {
       "Code": "8487",
-      "ClosingPrice": 56.5
+      "ClosingPrice": 57.2
     },
     {
       "Code": "8488",
-      "ClosingPrice": 7.64
+      "ClosingPrice": 7.23
+    },
+    {
+      "Code": "8499",
+      "ClosingPrice": 149
     },
     {
       "Code": "8908",
-      "ClosingPrice": 38.85
+      "ClosingPrice": 38.5
     },
     {
       "Code": "8926",
-      "ClosingPrice": 56.3
+      "ClosingPrice": 57.6
     },
     {
       "Code": "8940",
-      "ClosingPrice": 13.3
+      "ClosingPrice": 13.4
     },
     {
       "Code": "8996",
-      "ClosingPrice": 1135
+      "ClosingPrice": 1215
     },
     {
       "Code": "9103",
-      "ClosingPrice": 4.81
+      "ClosingPrice": 5.29
     },
     {
       "Code": "910322",
-      "ClosingPrice": 28.2
+      "ClosingPrice": 27.9
     },
     {
       "Code": "9105",
-      "ClosingPrice": 5.9
+      "ClosingPrice": 6.04
     },
     {
       "Code": "910861",
@@ -5338,32 +5358,28 @@
       "ClosingPrice": 2.55
     },
     {
-      "Code": "911622",
-      "ClosingPrice": 3.53
-    },
-    {
       "Code": "911868",
-      "ClosingPrice": 0.71
+      "ClosingPrice": 0.78
     },
     {
       "Code": "912000",
-      "ClosingPrice": 2.15
+      "ClosingPrice": 2.17
     },
     {
       "Code": "9136",
-      "ClosingPrice": 9.98
+      "ClosingPrice": 9.96
     },
     {
       "Code": "9802",
-      "ClosingPrice": 64.8
+      "ClosingPrice": 69
     },
     {
       "Code": "9902",
-      "ClosingPrice": 12.4
+      "ClosingPrice": 12.35
     },
     {
       "Code": "9904",
-      "ClosingPrice": 23.95
+      "ClosingPrice": 24.05
     },
     {
       "Code": "9905",
@@ -5371,23 +5387,23 @@
     },
     {
       "Code": "9906",
-      "ClosingPrice": 26.7
+      "ClosingPrice": 26.15
     },
     {
       "Code": "9907",
-      "ClosingPrice": 12.75
+      "ClosingPrice": 12.8
     },
     {
       "Code": "9908",
-      "ClosingPrice": 28.5
+      "ClosingPrice": 28.45
     },
     {
       "Code": "9910",
-      "ClosingPrice": 53.8
+      "ClosingPrice": 54.3
     },
     {
       "Code": "9911",
-      "ClosingPrice": 79.6
+      "ClosingPrice": 79.8
     },
     {
       "Code": "9912",
@@ -5395,67 +5411,63 @@
     },
     {
       "Code": "9914",
-      "ClosingPrice": 64.1
+      "ClosingPrice": 63.7
     },
     {
       "Code": "9917",
-      "ClosingPrice": 104.5
+      "ClosingPrice": 105
     },
     {
       "Code": "9918",
-      "ClosingPrice": 41.1
+      "ClosingPrice": 41
     },
     {
       "Code": "9919",
-      "ClosingPrice": 11.1
+      "ClosingPrice": 12.2
     },
     {
       "Code": "9921",
-      "ClosingPrice": 94.7
+      "ClosingPrice": 92.5
     },
     {
       "Code": "9924",
-      "ClosingPrice": 37.7
+      "ClosingPrice": 37.8
     },
     {
       "Code": "9925",
-      "ClosingPrice": 39.5
-    },
-    {
-      "Code": "9926",
-      "ClosingPrice": 48.9
+      "ClosingPrice": 39.45
     },
     {
       "Code": "9927",
-      "ClosingPrice": 51
+      "ClosingPrice": 52.2
     },
     {
       "Code": "9928",
-      "ClosingPrice": 11.75
+      "ClosingPrice": 12
     },
     {
       "Code": "9929",
-      "ClosingPrice": 10.6
+      "ClosingPrice": 10.45
     },
     {
       "Code": "9930",
-      "ClosingPrice": 58.7
+      "ClosingPrice": 59.6
     },
     {
       "Code": "9931",
-      "ClosingPrice": 34.85
+      "ClosingPrice": 34.95
     },
     {
       "Code": "9933",
-      "ClosingPrice": 59
+      "ClosingPrice": 58.4
     },
     {
       "Code": "9934",
-      "ClosingPrice": 8.3
+      "ClosingPrice": 8.38
     },
     {
       "Code": "9935",
-      "ClosingPrice": 20
+      "ClosingPrice": 20.25
     },
     {
       "Code": "9937",
@@ -5463,11 +5475,11 @@
     },
     {
       "Code": "9938",
-      "ClosingPrice": 30.65
+      "ClosingPrice": 30.85
     },
     {
       "Code": "9939",
-      "ClosingPrice": 136.5
+      "ClosingPrice": 138
     },
     {
       "Code": "9940",
@@ -5478,12 +5490,16 @@
       "ClosingPrice": 67.4
     },
     {
+      "Code": "9941A",
+      "ClosingPrice": 47.6
+    },
+    {
       "Code": "9942",
-      "ClosingPrice": 109
+      "ClosingPrice": 109.5
     },
     {
       "Code": "9943",
-      "ClosingPrice": 44.6
+      "ClosingPrice": 44.7
     },
     {
       "Code": "9944",
@@ -5491,7 +5507,7 @@
     },
     {
       "Code": "9945",
-      "ClosingPrice": 25.75
+      "ClosingPrice": 26.25
     },
     {
       "Code": "9946",
@@ -5499,11 +5515,11 @@
     },
     {
       "Code": "9955",
-      "ClosingPrice": 17.2
+      "ClosingPrice": 17.15
     },
     {
       "Code": "9958",
-      "ClosingPrice": 64.4
+      "ClosingPrice": 64.6
     },
     {
       "Code": "00411A",
